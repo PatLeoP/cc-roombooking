@@ -1,0 +1,85 @@
+{
+  "observed_at": "2026-11-30T11:37:35.185Z",
+  "mode": "local offline file playback only",
+  "video": "docs/evidence/azure/deployed-journey-20261130113011314-495913.webm",
+  "sha256": "c229454a4fb5875932f364c174dfae252752b0f74047341a2569ef7003c860d4",
+  "bytes": 7132896,
+  "browser": {
+    "channel": "chrome",
+    "version": "158.0.8127.38",
+    "fresh_context": true,
+    "offline": true,
+    "service_workers": "block"
+  },
+  "metadata": {
+    "initial_duration_seconds": 65,
+    "duration_seconds": 65,
+    "width": 1440,
+    "height": 960,
+    "ready_state": 4,
+    "media_error": null
+  },
+  "frames": [
+    {
+      "seconds": 15,
+      "path": ".cache/video-qa/frame-015s.png"
+    },
+    {
+      "seconds": 35,
+      "path": ".cache/video-qa/frame-035s.png"
+    },
+    {
+      "seconds": 55,
+      "path": ".cache/video-qa/frame-055s.png"
+    }
+  ],
+  "blocked_nonlocal_request_protocols": [],
+  "status": "PASSED_SAMPLED_LOCAL_VIDEO_QA",
+  "checks": {
+    "local_file_guard": "PASS",
+    "duration_between_60_and_120_seconds": true,
+    "decoded_without_media_error": true,
+    "native_frame_dimensions": {
+      "width": 1440,
+      "height": 960
+    },
+    "requested_seek_frames_captured": [
+      15,
+      35,
+      55
+    ],
+    "sampled_text_legible_at_native_resolution": true,
+    "sampled_layout_has_no_unintended_clipping": true,
+    "unwanted_player_browser_or_composited_overlays_detected": false,
+    "sampled_fictional_room_context_visible": true,
+    "network_attempts_observed_by_context_route": 0,
+    "context_closed": true,
+    "fresh_browser_process_closed": true
+  },
+  "visual_observations": [
+    {
+      "seconds": 15,
+      "observation": "Legible native reservation dialog for Demo Library Study Area, Tuesday 1 Dec 15:00-16:00, one shared seat. Expected stale-capacity conflict message is visible. Dialog footer labels the reservation as a fictional project room. Background blur is the intentional application dialog backdrop; no added video/player overlay is visible."
+    },
+    {
+      "seconds": 35,
+      "observation": "Demo Group Room A is unavailable in search while its own reservation is Confirmed in My bookings; Demo Group Room B remains available. Prior Demo Library Study Area reservation is Cancelled. Room labels, four/eight-seat capacities and controls are legible at native resolution."
+    },
+    {
+      "seconds": 55,
+      "observation": "The saved own exclusive reservation remains Confirmed and library history remains Cancelled. Background confirmation reads Waiting for background processing; this frame makes no delivered-email claim. Layout and text remain legible without unintended overlays."
+    }
+  ],
+  "method": "Installed Playwright launched installed Chrome headless with a fresh ephemeral context, offline=true and service workers blocked. Only a guarded local file HTML/video was loaded; nonlocal routed requests were rejected. Local video frames were sought and captured without installing tools, transcoding or re-encoding.",
+  "initial_attempt": {
+    "outcome": "Sandboxed Chrome launch aborted before context/video playback (SIGABRT/EPERM).",
+    "recovery": "Same bounded offline local-file check succeeded with approved process-launch escalation."
+  },
+  "limits": [
+    "Three sampled still frames plus browser decode metadata were inspected; the complete 65-second temporal sequence and audio were not reviewed end to end.",
+    "This local recording QA does not independently establish the deployed origin, Azure requests, managed persistence, worker delivery or notification receipt; use the separate live acceptance and recording evidence.",
+    "No real email delivery is claimed; sampled background status is pending.",
+    "This is not an eight-minute human presentation/demo rehearsal or a human team signoff.",
+    "No Azure/API/network/account call, application/source/recording-script change, user-browser access, tool installation or video re-encoding was performed."
+  ]
+}

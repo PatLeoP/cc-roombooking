@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-11-30T11:02:59.903772+00:00",
+  "kind": "POSTHOC_PLATFORM_SIDE_EFFECT_ATTRIBUTION",
+  "original_manifest_unchanged": true,
+  "baseline_group_empty": true,
+  "only_preserved_resource": "Default Application Insights Smart Detection action group",
+  "component_to_group_creation_seconds": 2.1353,
+  "group_creation_correlation": "1e751e67-fe4d-44a2-b5da-124d4da6b7d5",
+  "group_write_correlations": [
+    "1e751e67-fe4d-44a2-b5da-124d4da6b7d5"
+  ],
+  "metadata_sha256": "242db837e10ccf0e57a842d094cdb44020bc6729dadf49ad7943b9afedc936a3",
+  "no_custom_notification_endpoints": true,
+  "rule_inventory_observation": {
+    "count": 0,
+    "nextLink": false
+  },
+  "attribution": "Inference from initial empty group, documented automatic behavior, sub-three-second creation sequence, unchanged default configuration and sole residual. Not name-only or original tagged ownership.",
+  "source": "https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/proactive-failure-diagnostics",
+  "status": "REMOVAL_VERIFIED",
+  "deletion_verified_utc": "2026-11-30T11:03:56.645444+00:00",
+  "remaining_group_resources": 0,
+  "original_group_metadata_preserved": true
+}

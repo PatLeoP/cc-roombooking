@@ -1,0 +1,21 @@
+{
+  "region": "spaincentral",
+  "observation": {
+    "environment_mode": "WorkloadProfiles",
+    "infrastructure_resource_group": null,
+    "infrastructure_subnet_id": null,
+    "logs_destination": "azure-monitor",
+    "provisioning_state": "Succeeded",
+    "workload_profiles": [
+      {
+        "enableFips": false,
+        "name": "Consumption",
+        "workloadProfileType": "Consumption"
+      }
+    ]
+  },
+  "owned_manifest_identity_verified": true,
+  "scope_limit": "Environment configuration only; public app, trigger and cleanup evidence remain separate.",
+  "recorded_utc": "2026-11-30T09:35:09.599045+00:00",
+  "observation_time_note": "Configuration retained by the readiness poll in the first run recovery state; individual poll timestamp was not stored."
+}

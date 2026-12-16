@@ -1,0 +1,23 @@
+{
+  "recorded_utc": "2026-11-30T12:14:34.633430+00:00",
+  "deletion_verified_utc": "2026-11-30T12:13:37.993234+00:00",
+  "run_id": "88d766a5-eb2b-4de5-88d8-6a6d8600ec36",
+  "status": "RESOURCES_REMOVED_GROUP_PRESERVED",
+  "manifest_entry_count": 26,
+  "all_manifest_entries_removed": true,
+  "remaining_project_resource_count": 0,
+  "remaining_budget_count": 0,
+  "remaining_scoped_role_count": 0,
+  "existing_group_preserved": true,
+  "original_group_metadata_preserved": true,
+  "providers_left_registered": true,
+  "application_source_sha256": "1ca2bd73056dbd5d3879d921fa8db7f9c7560bad9461c340494ae395485d0be0",
+  "application_source_still_matches": true,
+  "recovery_state_retained_privately": true,
+  "limits": "Verified resource absence is not actual-cost data; it does not establish human rehearsal or teammate reproduction.",
+  "independent_readback_utc": "2026-11-30T13:41:15.245078+00:00",
+  "independent_resource_inventory_count": 0,
+  "independent_budget_inventory_count": 0,
+  "independent_scoped_role_inventory_count": 0,
+  "original_metadata_rechecked": true
+}

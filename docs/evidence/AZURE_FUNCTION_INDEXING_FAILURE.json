@@ -1,0 +1,9 @@
+{
+  "observed_utc": "2026-11-30T09:30:58Z",
+  "scope": "Exact owned Application Insights resource, deployment time window, bounded error-level messages",
+  "error": "ImportError: cannot import name AzureQueuePublisher from worker",
+  "resolved_module": "/azure-functions-host/workers/python/3.12/LINUX/X64/worker.py",
+  "effect": "Azure worker failed to index functions; all three trigger names absent, booking notification stayed PENDING for180s.",
+  "core_api": "76 checks PASS, zero unexpected5xx, own cleanup PASS; see AZURE_FIRST_RUN_APP_ACCEPTANCE.json",
+  "fix_plan": "Rename project module booking_worker.py, verify host-path collision regression and stagedLinux imports, complete original owned-resource cleanup, then deploy fresh source/state without bypassing fingerprints."
+}

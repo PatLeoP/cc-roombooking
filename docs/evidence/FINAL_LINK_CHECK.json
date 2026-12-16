@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-30T14:15:12.814612+00:00",
+  "markdown_files": 77,
+  "local_targets_checked": 518,
+  "missing_targets": [],
+  "public_markdown_json_files_scanned": 124,
+  "exact_private_identifier_findings": [],
+  "json_files_parsed": 47,
+  "json_parse_errors": [],
+  "extracted_test_source_config_identities_still_match": 58,
+  "limits": "Local target existence and exact private subscription/tenant/email scan; not repository-history, arbitrary-secret or external-URL audit. Standalone ZIP has a stricter extracted-link check and external validation report."
+}

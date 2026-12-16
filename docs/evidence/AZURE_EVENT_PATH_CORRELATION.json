@@ -1,0 +1,53 @@
+{
+  "observed_utc": "2026-11-30T11:46:03.776901+00:00",
+  "run_id": "88d766a5-eb2b-4de5-88d8-6a6d8600ec36",
+  "status": "OBSERVED_CORRELATED_ASYNC_PATH",
+  "booking_id": "0cad1d36e11045cdb70a6643ffc4312f",
+  "date": "2026-12-01",
+  "created_outbox": {
+    "booking_id": "0cad1d36e11045cdb70a6643ffc4312f",
+    "date": "2026-12-01",
+    "event_id": "277165ff5e3943e88a8b3e4b259eca26",
+    "event_type": "booking.created",
+    "room_id": "demo-group-small",
+    "row_id": "outbox:277165ff5e3943e88a8b3e4b259eca26",
+    "slot": "12:00",
+    "status": "SIMULATED"
+  },
+  "durable_receipt": {
+    "booking_id": "0cad1d36e11045cdb70a6643ffc4312f",
+    "channel": "simulation",
+    "date": "2026-12-01",
+    "event_id": "277165ff5e3943e88a8b3e4b259eca26",
+    "event_type": "booking.created",
+    "room_id": "demo-group-small",
+    "row_id": "notification:277165ff5e3943e88a8b3e4b259eca26",
+    "slot": "12:00",
+    "status": "SIMULATED"
+  },
+  "queue_success_correlations": [
+    {
+      "channel": "simulation",
+      "event_id": "277165ff5e3943e88a8b3e4b259eca26",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "419f81ed-dc46-4903-954e-56aefdb47854",
+      "invocation_ids_match": true,
+      "operation_id": "a5a66f5e71ee7ad468eb9da8746f890b",
+      "request_invocation_id": "419f81ed-dc46-4903-954e-56aefdb47854",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:08.303806Z"
+    }
+  ],
+  "successful_timer_dispatched_nonzero_in_window": true,
+  "all_selected_load_bookings_cancelled_in_managed_table": true,
+  "selected_load_booking_count": 18,
+  "all_selected_slots_allocated_zero": true,
+  "managed_identity_used_directly": true,
+  "operator_data_role_added": false,
+  "limits": [
+    "Timer dispatch counts do not individually identify each enqueue; no single cross-service distributed trace is invented.",
+    "SIMULATED is a durable project receipt, not email delivery.",
+    "Only selected fictional rows and slots were audited."
+  ]
+}

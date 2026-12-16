@@ -1,0 +1,35 @@
+{
+  "expected": {
+    "amount": 8,
+    "timeGrain": "Monthly",
+    "startDate": "2026-11-01T00:00:00Z",
+    "notifications": {
+      "Actual80": {
+        "enabled": true,
+        "operator": "GreaterThanOrEqualTo",
+        "threshold": 80,
+        "threshold_python_type": "int",
+        "thresholdType": "Actual",
+        "email_matches_approved": true
+      }
+    }
+  },
+  "actual": {
+    "amount": 8.0,
+    "timeGrain": "Monthly",
+    "startDate": "2026-11-01T00:00:00Z",
+    "notifications": {
+      "actual80": {
+        "enabled": true,
+        "operator": "GreaterThanOrEqualTo",
+        "threshold": 80.0,
+        "threshold_python_type": "float",
+        "thresholdType": "Actual",
+        "email_matches_approved": true
+      }
+    }
+  },
+  "actual_currency": "EUR",
+  "signature_equal": false,
+  "billable_resources_created": false
+}

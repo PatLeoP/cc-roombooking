@@ -1,0 +1,1156 @@
+{
+  "booking_ids": [
+    "21586bf6e0a6495c8ad51cf7ca86e8c8",
+    "22d3cd7c90ba4c649149cd0a990c612b",
+    "2a00d5e26e884acc9c9e26d31a304344",
+    "3dd4c15ce5f44682815df7b5963d7d2a",
+    "4f5cf2a00a4a420da4a58ffca4dc4fd0",
+    "621090b5354047df91d3ad50abd1e7f2",
+    "636f297850fd490eb036344bf868fbe7",
+    "676e0647b1454a1493edad0ee4e829d5",
+    "67d1a19474464825b5cc2d6197b2ac42",
+    "9a6bcfba77834e52a9b7687acf10cd66",
+    "b22f0f574f554acab28366433e408d3e",
+    "c1fa7cc5bbf64cdb9d7645522a79c27f",
+    "d3e84fecafe848249f315cf44aa99c91",
+    "e92f0e63ee494b0386f27ddb59dd4272",
+    "ec28d55358934a9b923507c41b29b173",
+    "fb22516910a041d09ae21ca979d01c7c",
+    "fc20899529c04f16bf914f98cb367442",
+    "fd7346173f4147489bc21c92b784c926"
+  ],
+  "booking_records": [
+    {
+      "allocation": 1,
+      "booking_id": "3dd4c15ce5f44682815df7b5963d7d2a",
+      "booking_mode": "shared_seats",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-library-study",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "d3e84fecafe848249f315cf44aa99c91",
+      "booking_mode": "shared_seats",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-library-study",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "ec28d55358934a9b923507c41b29b173",
+      "booking_mode": "shared_seats",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-library-study",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 4,
+      "booking_id": "fd7346173f4147489bc21c92b784c926",
+      "booking_mode": "exclusive_room",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-group-small",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "c1fa7cc5bbf64cdb9d7645522a79c27f",
+      "booking_mode": "shared_seats",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-library-study",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "fb22516910a041d09ae21ca979d01c7c",
+      "booking_mode": "shared_seats",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-library-study",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 4,
+      "booking_id": "4f5cf2a00a4a420da4a58ffca4dc4fd0",
+      "booking_mode": "exclusive_room",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-group-small",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "621090b5354047df91d3ad50abd1e7f2",
+      "booking_mode": "shared_seats",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-library-study",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 4,
+      "booking_id": "22d3cd7c90ba4c649149cd0a990c612b",
+      "booking_mode": "exclusive_room",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-group-small",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "e92f0e63ee494b0386f27ddb59dd4272",
+      "booking_mode": "shared_seats",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-library-study",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 4,
+      "booking_id": "fc20899529c04f16bf914f98cb367442",
+      "booking_mode": "exclusive_room",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-group-small",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "67d1a19474464825b5cc2d6197b2ac42",
+      "booking_mode": "shared_seats",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-library-study",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "9a6bcfba77834e52a9b7687acf10cd66",
+      "booking_mode": "shared_seats",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-library-study",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 4,
+      "booking_id": "676e0647b1454a1493edad0ee4e829d5",
+      "booking_mode": "exclusive_room",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-group-small",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "636f297850fd490eb036344bf868fbe7",
+      "booking_mode": "shared_seats",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-library-study",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "2a00d5e26e884acc9c9e26d31a304344",
+      "booking_mode": "shared_seats",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-library-study",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "b22f0f574f554acab28366433e408d3e",
+      "booking_mode": "shared_seats",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-library-study",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "21586bf6e0a6495c8ad51cf7ca86e8c8",
+      "booking_mode": "shared_seats",
+      "date": "2026-12-01",
+      "party_size": 1,
+      "room_id": "demo-library-study",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    }
+  ],
+  "both_modes_created": true,
+  "cleanup": {
+    "attempted": true,
+    "cancelled_active_booking_ids": [],
+    "errors": [],
+    "final_http_invariants": {
+      "passed": true,
+      "rooms": [
+        {
+          "active_allocation": 0,
+          "active_own_bookings": 0,
+          "available": true,
+          "passed": true,
+          "remaining_seats": 4,
+          "room_id": "demo-library-study"
+        },
+        {
+          "active_allocation": 0,
+          "active_own_bookings": 0,
+          "available": true,
+          "passed": true,
+          "remaining_seats": null,
+          "room_id": "demo-group-small"
+        }
+      ]
+    },
+    "logout_status": 204,
+    "remaining_active_own_booking_ids": [],
+    "verified_empty": true
+  },
+  "completed_at": "2026-11-30T11:26:32.147403+00:00",
+  "create_attempts": 60,
+  "deployment": {
+    "budget_currency_match": true,
+    "deployment_id": "88d766a5-eb2b-4de5-88d8-6a6d8600ec36",
+    "origin": "https://roomdemo6ac741-web.purplesky-9e467949.spaincentral.azurecontainerapps.io",
+    "region": "spaincentral",
+    "saved_deployment_status": "DEPLOYING",
+    "scope_limit": "State validation is not an independent Azure ownership/registry/trigger observation.",
+    "source_sha256": "1ca2bd73056dbd5d3879d921fa8db7f9c7560bad9461c340494ae395485d0be0",
+    "target_fingerprint_match": true
+  },
+  "future_date": "2026-12-01",
+  "http_statuses": {
+    "200": 78,
+    "201": 18,
+    "409": 42
+  },
+  "identity_model": "one fresh fictional authenticated account shared by 20 logical clients; auth outside timing",
+  "iterations_each": 3,
+  "latency": {
+    "count": 138,
+    "max_ms": 4529.898,
+    "p50_ms": 391.012,
+    "p95_ms": 2880.838
+  },
+  "latency_by_method": {
+    "DELETE": {
+      "count": 18,
+      "max_ms": 4529.898,
+      "p50_ms": 519.073,
+      "p95_ms": 4529.898
+    },
+    "GET": {
+      "count": 60,
+      "max_ms": 979.411,
+      "p50_ms": 128.495,
+      "p95_ms": 975.967
+    },
+    "POST": {
+      "count": 60,
+      "max_ms": 4362.908,
+      "p50_ms": 1017.609,
+      "p95_ms": 2922.149
+    }
+  },
+  "limitations": [
+    "Short warm mixed workload, not sustained capacity, cold-start or authentication throughput.",
+    "HTTP-observed invariants require independent managed-identity storage cross-check using all observed booking IDs.",
+    "A transport-uncertain write fails the run even if the immediate cleanup snapshot is empty.",
+    "Fictional accounts/history persist until approved managed-data teardown; no real email or school booking."
+  ],
+  "logical_clients": 20,
+  "maximum_create_attempts": 60,
+  "measured_elapsed_s": 7.259,
+  "no_unexpected_5xx": true,
+  "p95_target_passed": false,
+  "post_work_http_invariants": {
+    "passed": true,
+    "rooms": [
+      {
+        "active_allocation": 0,
+        "active_own_bookings": 0,
+        "available": true,
+        "passed": true,
+        "remaining_seats": 4,
+        "room_id": "demo-library-study"
+      },
+      {
+        "active_allocation": 0,
+        "active_own_bookings": 0,
+        "available": true,
+        "passed": true,
+        "remaining_seats": null,
+        "room_id": "demo-group-small"
+      }
+    ]
+  },
+  "predeclared_target": {
+    "capacity_invariants": true,
+    "percentile_method": "nearest rank; auth/prewrite/warmup/inspection/cleanup excluded",
+    "unexpected_5xx": 0,
+    "warm_operation_p95_ms_lte": 1000
+  },
+  "prewrite_guards": "PASS",
+  "run_id": "e38749ed9a494df09dec89f37fe8f596",
+  "samples": [
+    {
+      "elapsed_ms": 33.84,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 75.253,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 115.039,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 128.495,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 286.422,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 288.453,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 325.51,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 444.396,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 448.232,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 444.379,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 451.368,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 525.144,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 965.253,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 970.691,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 971.72,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 971.154,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 976.177,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 973.202,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 975.967,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 979.411,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 976.461,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 360.38,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 1209.987,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 366.251,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 364.355,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 150.323,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 148.19,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 157.903,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 1295.66,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 1457.323,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 847.728,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 1533.661,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 97.853,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 193.621,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 188.579,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 1066.325,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 82.049,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 1809.208,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 1771.95,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 1240.152,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 114.27,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 128.024,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 1084.728,
+      "method": "DELETE",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 115.142,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 208.085,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 94.28,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 932.004,
+      "method": "DELETE",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 2543.865,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 1062.591,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 70.467,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 74.371,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 72.726,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 2168.003,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 1731.455,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 2786.613,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 1825.354,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 1017.609,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 133.961,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 124.933,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 308.17,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 231.887,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 1240.426,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 134.678,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 46.296,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 2743.228,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 1712.686,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 120.716,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 3727.567,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 128.646,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 2352.521,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 306.489,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 1107.515,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 102.94,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 121.512,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 3521.018,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 150.166,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 277.098,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 274.157,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 181.148,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 1004.339,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 201.41,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 44.264,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 1114.067,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 203.034,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 180.782,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 79.048,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 44.943,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 982.542,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 948.032,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 4529.898,
+      "method": "DELETE",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 1278.547,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 1053.329,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 567.575,
+      "method": "DELETE",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 85.377,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 2922.149,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 2641.859,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 68.267,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 582.48,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 587.835,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 1905.686,
+      "method": "DELETE",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 106.294,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 443.868,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 411.246,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 1085.686,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 4362.908,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 188.76,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 98.223,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 685.601,
+      "method": "DELETE",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 166.112,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 78.377,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 519.073,
+      "method": "DELETE",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 3939.917,
+      "method": "DELETE",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 54.57,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 60.006,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 391.012,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 169.17,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 1595.91,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 30.407,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 519.764,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 409
+    },
+    {
+      "elapsed_ms": 2880.838,
+      "method": "DELETE",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 310.128,
+      "method": "DELETE",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 407.26,
+      "method": "DELETE",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 129.252,
+      "method": "GET",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 83.52,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 1090.823,
+      "method": "DELETE",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 803.732,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 300.493,
+      "method": "POST",
+      "room_id": "demo-group-small",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 675.741,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 432.393,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 1303.215,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 288.623,
+      "method": "DELETE",
+      "room_id": "demo-group-small",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 226.842,
+      "method": "DELETE",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 92.937,
+      "method": "GET",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 416.917,
+      "method": "DELETE",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 202.321,
+      "method": "DELETE",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 299.197,
+      "method": "DELETE",
+      "room_id": "demo-library-study",
+      "status": 200
+    },
+    {
+      "elapsed_ms": 200.566,
+      "method": "POST",
+      "room_id": "demo-library-study",
+      "status": 201
+    },
+    {
+      "elapsed_ms": 124.773,
+      "method": "DELETE",
+      "room_id": "demo-library-study",
+      "status": 200
+    }
+  ],
+  "slot": "14:00",
+  "started_at": "2026-11-30T11:26:22.602791+00:00",
+  "status": "FAILED",
+  "uncertain_write_observed": false,
+  "work_errors": [],
+  "workload_completed": true
+}

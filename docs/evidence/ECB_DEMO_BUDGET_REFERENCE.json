@@ -1,0 +1,8 @@
+{
+  "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+  "rate_date": "2026-11-27",
+  "usd_per_eur": "1.0957",
+  "eur8_reference_usd": "8.7656",
+  "usd10_reference_eur": "9.126585744273067445468650178",
+  "limits": "Reference rate, not invoice conversion or guaranteed future exchange rate."
+}

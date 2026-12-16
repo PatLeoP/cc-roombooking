@@ -1,0 +1,41 @@
+{
+  "queried_utc": "2026-11-30T12:14:40.382385+00:00",
+  "scope": "Approved subscription query constrained to the exact project resource group",
+  "query": {
+    "type": "ActualCost",
+    "timeframe": "Custom",
+    "timePeriod": {
+      "from": "2026-11-30T00:00:00Z",
+      "to": "2026-11-30T12:13:37.993234+00:00"
+    },
+    "dataset": {
+      "granularity": "Daily",
+      "aggregation": {
+        "totalCost": {
+          "name": "PreTaxCost",
+          "function": "Sum"
+        }
+      },
+      "filter": {
+        "dimensions": {
+          "name": "ResourceGroup",
+          "operator": "In",
+          "values": [
+            "rg-p2-student-dev"
+          ]
+        }
+      },
+      "grouping": [
+        {
+          "type": "Dimension",
+          "name": "ResourceGroup"
+        }
+      ]
+    }
+  },
+  "exit_code": 1,
+  "actual_amount_verified": false,
+  "pagination_followed": false,
+  "failure_category": "HTTP429TooManyRequests",
+  "interpretation": "Empty/failed/partial responses do not prove zero spend; provider usage may lag. No further API retry or permissions change in this run."
+}

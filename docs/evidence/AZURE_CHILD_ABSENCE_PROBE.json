@@ -1,0 +1,6 @@
+{
+  "resource_key": "queue-booking-events",
+  "manifest_status": "PLANNED",
+  "exit_code": 1,
+  "sanitized_error": "ERROR: Not Found({\"error\":{\"code\":\"QueueNotFound\",\"message\":\"The specified queue does not exist.\\nRequestId:04ff1f45-e003-0078-52a9-808ae5000000\\nTime:2026-11-30T09:01:57.0420061Z\"}})\n"
+}

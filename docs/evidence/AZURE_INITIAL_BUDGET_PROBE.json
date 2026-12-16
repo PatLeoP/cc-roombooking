@@ -1,0 +1,4 @@
+{
+  "exit_code": 1,
+  "sanitized_error": "ERROR: Not Found({\"error\":{\"code\":\"404\",\"message\":\"No budget found matching budgetName: booking-438059aeb0224b4d, under storageScope: EntityType = Subscription, EntityId = <subscription>, ChildScope = EntityType = ResourceGroup, EntityId = rg-p2-student-dev, ChildScope = , MetaData =  , MetaData =   (Request ID: fe29a6eb-ada6-4803-80d6-97c9dba628b5)\"}})\n"
+}

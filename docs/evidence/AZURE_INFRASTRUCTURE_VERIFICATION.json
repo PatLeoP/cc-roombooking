@@ -1,0 +1,48 @@
+{
+  "observed_utc": "2026-11-30T11:28:18.443339+00:00",
+  "run_id": "88d766a5-eb2b-4de5-88d8-6a6d8600ec36",
+  "region": "spaincentral",
+  "web": {
+    "ready_revision": "roomdemo6ac741-web--0000001",
+    "image": "roomdemo6ac741acr.azurecr.io/campus-booking:run-88d766a5eb2b4de5",
+    "https_external": true,
+    "origin": "https://roomdemo6ac741-web.purplesky-9e467949.spaincentral.azurecontainerapps.io",
+    "expected_user_assigned_identity_present": true
+  },
+  "own_acr_digest": "sha256:672abd546b7968909ed81c3968ed6ea35cce243be1cee818df0c054b53ab5f91",
+  "functions_registered": [
+    "DispatchBookingOutbox",
+    "ProcessBookingNotification",
+    "RecordPoisonBookingNotification"
+  ],
+  "health": {
+    "/health/live": {
+      "body": {
+        "status": "alive"
+      },
+      "status": 200
+    },
+    "/health/ready": {
+      "body": {
+        "status": "ready",
+        "storage": "azure"
+      },
+      "status": 200
+    }
+  },
+  "environment": {
+    "environment_mode": "WorkloadProfiles",
+    "infrastructure_resource_group": null,
+    "infrastructure_subnet_id": null,
+    "logs_destination": "azure-monitor",
+    "provisioning_state": "Succeeded",
+    "workload_profiles": [
+      {
+        "enableFips": false,
+        "name": "Consumption",
+        "workloadProfileType": "Consumption"
+      }
+    ]
+  },
+  "limits": "Does not prove mixed-mode bookings, actual timer/queue execution, spend, fresh-clone human rehearsal, or teardown."
+}

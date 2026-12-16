@@ -1,0 +1,26 @@
+{
+  "group_exists": true,
+  "missing_providers": [
+    "Microsoft.App",
+    "Microsoft.ContainerRegistry",
+    "Microsoft.Storage",
+    "Microsoft.Web",
+    "Microsoft.ManagedIdentity",
+    "Microsoft.OperationalInsights",
+    "Microsoft.Insights"
+  ],
+  "mutation": false,
+  "provider_states": {
+    "Microsoft.App": "NotRegistered",
+    "Microsoft.Authorization": "RegistrationFree",
+    "Microsoft.Consumption": "RegistrationFree",
+    "Microsoft.ContainerRegistry": "NotRegistered",
+    "Microsoft.Insights": "NotRegistered",
+    "Microsoft.ManagedIdentity": "NotRegistered",
+    "Microsoft.OperationalInsights": "NotRegistered",
+    "Microsoft.Storage": "NotRegistered",
+    "Microsoft.Web": "NotRegistered"
+  },
+  "resource_count": 0,
+  "resource_group_mode": "existing_empty"
+}

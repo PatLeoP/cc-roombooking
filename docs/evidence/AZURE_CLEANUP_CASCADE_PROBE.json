@@ -1,0 +1,6 @@
+{
+  "resource_key": "function-plan",
+  "after_function_app_delete": true,
+  "exit_code": 1,
+  "sanitized_error": "ERROR: Not Found({\"error\":{\"code\":\"ResourceNotFound\",\"message\":\"The Resource 'Microsoft.Web/serverFarms/roomdemo542f56-plan' under resource group '[resource_group]' was not found. For more details please go to https://aka.ms/ARMResourceNotFoundFix\"}})\n"
+}

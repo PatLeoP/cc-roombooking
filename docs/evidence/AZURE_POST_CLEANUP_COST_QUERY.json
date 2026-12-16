@@ -1,0 +1,32 @@
+{
+  "queried_utc": "2026-11-30T11:06:43.483947+00:00",
+  "scope": "Approved project group, demo day, after first-run cleanup",
+  "exit_code": 1,
+  "query": {
+    "type": "Usage",
+    "timeframe": "Custom",
+    "timePeriod": {
+      "from": "2026-11-30T00:00:00Z",
+      "to": "2026-12-01T00:00:00Z"
+    },
+    "dataset": {
+      "granularity": "Daily",
+      "aggregation": {
+        "totalCost": {
+          "name": "PreTaxCost",
+          "function": "Sum"
+        }
+      },
+      "grouping": [
+        {
+          "type": "Dimension",
+          "name": "ServiceName"
+        }
+      ]
+    }
+  },
+  "actual_spend_retrieved": false,
+  "result": "Cost API unavailable; raw failure retained privately.",
+  "interpretation": "Empty rows or failed queries do not prove zero spend; usage/billing may lag.",
+  "failure_category": "HTTP429TooManyRequests"
+}

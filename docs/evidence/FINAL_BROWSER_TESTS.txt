@@ -1,0 +1,21 @@
+
+> test:browser
+> playwright test
+
+[WebServer] INFO:     Started server process [87014]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+
+Running 4 tests using 1 worker
+
+(node:87015) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:87015) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/browser/journey.spec.js:31:1 › desktop/mobile filters, numeric sort, states, and keyboard (1.6s)
+  ✓  2 tests/browser/journey.spec.js:87:1 › two users, lost response retry, stale capacity, privacy, cancellation and logout (3.6s)
+  ✓  3 tests/browser/journey.spec.js:143:1 › 375px screenshots and keyboard reservation action (252ms)
+  ✓  4 tests/browser/journey.spec.js:164:1 › actual server process restart preserves session and booking (2.5s)
+
+  4 passed (10.2s)

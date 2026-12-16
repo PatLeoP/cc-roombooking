@@ -1,0 +1,1237 @@
+{
+  "backend": "azure",
+  "bookings": [
+    {
+      "allocation": 4,
+      "booking_id": "0cad1d36e11045cdb70a6643ffc4312f",
+      "date": "2026-12-01",
+      "notification_status": "SIMULATED",
+      "room_id": "demo-group-small",
+      "row_id": "booking:0cad1d36e11045cdb70a6643ffc4312f",
+      "slot": "12:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "21586bf6e0a6495c8ad51cf7ca86e8c8",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-library-study",
+      "row_id": "booking:21586bf6e0a6495c8ad51cf7ca86e8c8",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 4,
+      "booking_id": "22d3cd7c90ba4c649149cd0a990c612b",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-group-small",
+      "row_id": "booking:22d3cd7c90ba4c649149cd0a990c612b",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 4,
+      "booking_id": "2668276d71ca428c9decb559b5e0ba2c",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-group-small",
+      "row_id": "booking:2668276d71ca428c9decb559b5e0ba2c",
+      "slot": "11:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "2a00d5e26e884acc9c9e26d31a304344",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-library-study",
+      "row_id": "booking:2a00d5e26e884acc9c9e26d31a304344",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "3dd4c15ce5f44682815df7b5963d7d2a",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-library-study",
+      "row_id": "booking:3dd4c15ce5f44682815df7b5963d7d2a",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 4,
+      "booking_id": "4f5cf2a00a4a420da4a58ffca4dc4fd0",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-group-small",
+      "row_id": "booking:4f5cf2a00a4a420da4a58ffca4dc4fd0",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 3,
+      "booking_id": "5b128552e82149f78cd598bbf1df98fe",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-library-study",
+      "row_id": "booking:5b128552e82149f78cd598bbf1df98fe",
+      "slot": "11:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "621090b5354047df91d3ad50abd1e7f2",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-library-study",
+      "row_id": "booking:621090b5354047df91d3ad50abd1e7f2",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "636f297850fd490eb036344bf868fbe7",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-library-study",
+      "row_id": "booking:636f297850fd490eb036344bf868fbe7",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 4,
+      "booking_id": "676e0647b1454a1493edad0ee4e829d5",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-group-small",
+      "row_id": "booking:676e0647b1454a1493edad0ee4e829d5",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "67d1a19474464825b5cc2d6197b2ac42",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-library-study",
+      "row_id": "booking:67d1a19474464825b5cc2d6197b2ac42",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "9a6bcfba77834e52a9b7687acf10cd66",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-library-study",
+      "row_id": "booking:9a6bcfba77834e52a9b7687acf10cd66",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "b22f0f574f554acab28366433e408d3e",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-library-study",
+      "row_id": "booking:b22f0f574f554acab28366433e408d3e",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 4,
+      "booking_id": "c0c10f9d7311479ca6e16f3bd3e0add0",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-group-small",
+      "row_id": "booking:c0c10f9d7311479ca6e16f3bd3e0add0",
+      "slot": "11:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "c1fa7cc5bbf64cdb9d7645522a79c27f",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-library-study",
+      "row_id": "booking:c1fa7cc5bbf64cdb9d7645522a79c27f",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "d3e84fecafe848249f315cf44aa99c91",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-library-study",
+      "row_id": "booking:d3e84fecafe848249f315cf44aa99c91",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "e92f0e63ee494b0386f27ddb59dd4272",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-library-study",
+      "row_id": "booking:e92f0e63ee494b0386f27ddb59dd4272",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "ec28d55358934a9b923507c41b29b173",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-library-study",
+      "row_id": "booking:ec28d55358934a9b923507c41b29b173",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 1,
+      "booking_id": "fb22516910a041d09ae21ca979d01c7c",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-library-study",
+      "row_id": "booking:fb22516910a041d09ae21ca979d01c7c",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 4,
+      "booking_id": "fc20899529c04f16bf914f98cb367442",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-group-small",
+      "row_id": "booking:fc20899529c04f16bf914f98cb367442",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    },
+    {
+      "allocation": 4,
+      "booking_id": "fd7346173f4147489bc21c92b784c926",
+      "date": "2026-12-01",
+      "notification_status": "SUPPRESSED",
+      "room_id": "demo-group-small",
+      "row_id": "booking:fd7346173f4147489bc21c92b784c926",
+      "slot": "14:00",
+      "status": "CANCELLED"
+    }
+  ],
+  "date": "2026-12-01",
+  "limits": [
+    "Four sequential prefix reads are not an atomic snapshot; retry read-only if worker activity changes rows.",
+    "Slot allocation covers every booking in the associated slot, not only the selected booking IDs.",
+    "Rows alone do not prove trigger invocation; correlate event IDs with actual Azure Function logs.",
+    "SIMULATED/simulation is a durable project receipt, not email delivery."
+  ],
+  "missing_booking_ids": [],
+  "missing_created_event_booking_ids": [],
+  "missing_slot_ids": [],
+  "notifications": [
+    {
+      "booking_id": "e92f0e63ee494b0386f27ddb59dd4272",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "041f127eaed841a88a03a235a468dfca",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "notification:041f127eaed841a88a03a235a468dfca",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "22d3cd7c90ba4c649149cd0a990c612b",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "0bd2c3ccd8a24a14a69e9024d286b1cc",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-group-small",
+      "row_id": "notification:0bd2c3ccd8a24a14a69e9024d286b1cc",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "d3e84fecafe848249f315cf44aa99c91",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "0ff93bb227664f9f8b433843e7bc526c",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "notification:0ff93bb227664f9f8b433843e7bc526c",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "fc20899529c04f16bf914f98cb367442",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "13256877849d4d8e87e2dda4bf5478bb",
+      "event_type": "booking.created",
+      "room_id": "demo-group-small",
+      "row_id": "notification:13256877849d4d8e87e2dda4bf5478bb",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "636f297850fd490eb036344bf868fbe7",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "18501cdfdf91493eb0287cb645d5b5ec",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "notification:18501cdfdf91493eb0287cb645d5b5ec",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "fd7346173f4147489bc21c92b784c926",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "1c86da3705864c47af5785958cc0c2fe",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-group-small",
+      "row_id": "notification:1c86da3705864c47af5785958cc0c2fe",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "0cad1d36e11045cdb70a6643ffc4312f",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "277165ff5e3943e88a8b3e4b259eca26",
+      "event_type": "booking.created",
+      "room_id": "demo-group-small",
+      "row_id": "notification:277165ff5e3943e88a8b3e4b259eca26",
+      "slot": "12:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "676e0647b1454a1493edad0ee4e829d5",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "2e8eb3987d9c4902bf470bb47c8c31bc",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-group-small",
+      "row_id": "notification:2e8eb3987d9c4902bf470bb47c8c31bc",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "e92f0e63ee494b0386f27ddb59dd4272",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "36dc11bde2244acbbfc3d8db9d0366c1",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "notification:36dc11bde2244acbbfc3d8db9d0366c1",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "2a00d5e26e884acc9c9e26d31a304344",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "37cf67754bb8497cab64ef8d1458f188",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "notification:37cf67754bb8497cab64ef8d1458f188",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "c0c10f9d7311479ca6e16f3bd3e0add0",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "4b1d6a70ca574f3e8d1d185e522cc9c7",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-group-small",
+      "row_id": "notification:4b1d6a70ca574f3e8d1d185e522cc9c7",
+      "slot": "11:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "9a6bcfba77834e52a9b7687acf10cd66",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "5c802cca9a19477890ebb4e6e1fba328",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "notification:5c802cca9a19477890ebb4e6e1fba328",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "2668276d71ca428c9decb559b5e0ba2c",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "6c5ce68a88884f12837d871e97caee2b",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-group-small",
+      "row_id": "notification:6c5ce68a88884f12837d871e97caee2b",
+      "slot": "11:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "b22f0f574f554acab28366433e408d3e",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "7ad8934fc3344892862595d806b002a0",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "notification:7ad8934fc3344892862595d806b002a0",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "4f5cf2a00a4a420da4a58ffca4dc4fd0",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "7cc00ae1705e498d9292f296ead5f9ca",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-group-small",
+      "row_id": "notification:7cc00ae1705e498d9292f296ead5f9ca",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "3dd4c15ce5f44682815df7b5963d7d2a",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "7ecaba4069d94ac89014102ae63acd04",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "notification:7ecaba4069d94ac89014102ae63acd04",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "2a00d5e26e884acc9c9e26d31a304344",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "816fe2b291df43459e20f39c2d5b0a56",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "notification:816fe2b291df43459e20f39c2d5b0a56",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "21586bf6e0a6495c8ad51cf7ca86e8c8",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "853c2316a042422ca560e6142df7ff90",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "notification:853c2316a042422ca560e6142df7ff90",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "21586bf6e0a6495c8ad51cf7ca86e8c8",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "8ae7f74783d24d71a37a5d45d018c33f",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "notification:8ae7f74783d24d71a37a5d45d018c33f",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "67d1a19474464825b5cc2d6197b2ac42",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "943f6c1d43f644d59ba11c6a8a98e7bc",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "notification:943f6c1d43f644d59ba11c6a8a98e7bc",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "636f297850fd490eb036344bf868fbe7",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "9596e9612fc345be9739c1f95a695ed0",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "notification:9596e9612fc345be9739c1f95a695ed0",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "9a6bcfba77834e52a9b7687acf10cd66",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "9b4a1febfbbc40a4af115190bbbd91fc",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "notification:9b4a1febfbbc40a4af115190bbbd91fc",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "3dd4c15ce5f44682815df7b5963d7d2a",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "a392e31ef5fa43b68747e25dced99c5a",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "notification:a392e31ef5fa43b68747e25dced99c5a",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "621090b5354047df91d3ad50abd1e7f2",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "b06ae1ef2aa2470d9027c58b097979a4",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "notification:b06ae1ef2aa2470d9027c58b097979a4",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "67d1a19474464825b5cc2d6197b2ac42",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "b8c24602e95f403f8755996f26d47946",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "notification:b8c24602e95f403f8755996f26d47946",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "ec28d55358934a9b923507c41b29b173",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "b90d4c505a794bd78633d234aeff4684",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "notification:b90d4c505a794bd78633d234aeff4684",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "5b128552e82149f78cd598bbf1df98fe",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "bd2ae6667522469887ffa53cdcf94dd0",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "notification:bd2ae6667522469887ffa53cdcf94dd0",
+      "slot": "11:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "2668276d71ca428c9decb559b5e0ba2c",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "bfe3b1a84565454eac6eedb1dc1a07dc",
+      "event_type": "booking.created",
+      "room_id": "demo-group-small",
+      "row_id": "notification:bfe3b1a84565454eac6eedb1dc1a07dc",
+      "slot": "11:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "fb22516910a041d09ae21ca979d01c7c",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "c575ee07d2d847c59fe26d039bb5c74b",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "notification:c575ee07d2d847c59fe26d039bb5c74b",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "d3e84fecafe848249f315cf44aa99c91",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "c6431053c0de4636ad612b6275c79e19",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "notification:c6431053c0de4636ad612b6275c79e19",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "621090b5354047df91d3ad50abd1e7f2",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "ca3630bd3891403e9b8848f98999af23",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "notification:ca3630bd3891403e9b8848f98999af23",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "4f5cf2a00a4a420da4a58ffca4dc4fd0",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "cb7761421d1a4fd79c8a8d5664e9c560",
+      "event_type": "booking.created",
+      "room_id": "demo-group-small",
+      "row_id": "notification:cb7761421d1a4fd79c8a8d5664e9c560",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "22d3cd7c90ba4c649149cd0a990c612b",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "d3008739ea334765a7a3fbde5e75e0e8",
+      "event_type": "booking.created",
+      "room_id": "demo-group-small",
+      "row_id": "notification:d3008739ea334765a7a3fbde5e75e0e8",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "c1fa7cc5bbf64cdb9d7645522a79c27f",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "d46fa8c1d82c4bbf80237723cf56c526",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "notification:d46fa8c1d82c4bbf80237723cf56c526",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "fd7346173f4147489bc21c92b784c926",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "d94dc484e16241f0b81210a81989c3b9",
+      "event_type": "booking.created",
+      "room_id": "demo-group-small",
+      "row_id": "notification:d94dc484e16241f0b81210a81989c3b9",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "ec28d55358934a9b923507c41b29b173",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "e2da31c8f7f94310b262e7845c353d55",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "notification:e2da31c8f7f94310b262e7845c353d55",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "676e0647b1454a1493edad0ee4e829d5",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "e2f8bb50fcf9489b94e9b09c8bc41800",
+      "event_type": "booking.created",
+      "room_id": "demo-group-small",
+      "row_id": "notification:e2f8bb50fcf9489b94e9b09c8bc41800",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "fc20899529c04f16bf914f98cb367442",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "e6c33e8a01e94ed781c9fa9c9c9b1d94",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-group-small",
+      "row_id": "notification:e6c33e8a01e94ed781c9fa9c9c9b1d94",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "5b128552e82149f78cd598bbf1df98fe",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "eaad62aee7e24da197d9254759272dc3",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "notification:eaad62aee7e24da197d9254759272dc3",
+      "slot": "11:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "c1fa7cc5bbf64cdb9d7645522a79c27f",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "ed1f0b2204c3483989fbf780e697efd0",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "notification:ed1f0b2204c3483989fbf780e697efd0",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "0cad1d36e11045cdb70a6643ffc4312f",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "f0adfcd5143046f7a155dfe0e7badcc5",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-group-small",
+      "row_id": "notification:f0adfcd5143046f7a155dfe0e7badcc5",
+      "slot": "12:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "c0c10f9d7311479ca6e16f3bd3e0add0",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "f797a5026b0d41e1a1ee5558cb8338ac",
+      "event_type": "booking.created",
+      "room_id": "demo-group-small",
+      "row_id": "notification:f797a5026b0d41e1a1ee5558cb8338ac",
+      "slot": "11:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "b22f0f574f554acab28366433e408d3e",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "fa3574a8524446c9bcf90242953ecd0d",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "notification:fa3574a8524446c9bcf90242953ecd0d",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "fb22516910a041d09ae21ca979d01c7c",
+      "channel": "simulation",
+      "date": "2026-12-01",
+      "event_id": "fd35c999e5e14d688a1d847eb382c9e4",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "notification:fd35c999e5e14d688a1d847eb382c9e4",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    }
+  ],
+  "observed_at_utc": "2026-11-30T11:42:21.538973+00:00",
+  "orphan_notification_event_ids": [],
+  "outbox": [
+    {
+      "booking_id": "e92f0e63ee494b0386f27ddb59dd4272",
+      "date": "2026-12-01",
+      "event_id": "041f127eaed841a88a03a235a468dfca",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:041f127eaed841a88a03a235a468dfca",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "22d3cd7c90ba4c649149cd0a990c612b",
+      "date": "2026-12-01",
+      "event_id": "0bd2c3ccd8a24a14a69e9024d286b1cc",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-group-small",
+      "row_id": "outbox:0bd2c3ccd8a24a14a69e9024d286b1cc",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "d3e84fecafe848249f315cf44aa99c91",
+      "date": "2026-12-01",
+      "event_id": "0ff93bb227664f9f8b433843e7bc526c",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:0ff93bb227664f9f8b433843e7bc526c",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "fc20899529c04f16bf914f98cb367442",
+      "date": "2026-12-01",
+      "event_id": "13256877849d4d8e87e2dda4bf5478bb",
+      "event_type": "booking.created",
+      "room_id": "demo-group-small",
+      "row_id": "outbox:13256877849d4d8e87e2dda4bf5478bb",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "636f297850fd490eb036344bf868fbe7",
+      "date": "2026-12-01",
+      "event_id": "18501cdfdf91493eb0287cb645d5b5ec",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:18501cdfdf91493eb0287cb645d5b5ec",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "fd7346173f4147489bc21c92b784c926",
+      "date": "2026-12-01",
+      "event_id": "1c86da3705864c47af5785958cc0c2fe",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-group-small",
+      "row_id": "outbox:1c86da3705864c47af5785958cc0c2fe",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "0cad1d36e11045cdb70a6643ffc4312f",
+      "date": "2026-12-01",
+      "event_id": "277165ff5e3943e88a8b3e4b259eca26",
+      "event_type": "booking.created",
+      "room_id": "demo-group-small",
+      "row_id": "outbox:277165ff5e3943e88a8b3e4b259eca26",
+      "slot": "12:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "676e0647b1454a1493edad0ee4e829d5",
+      "date": "2026-12-01",
+      "event_id": "2e8eb3987d9c4902bf470bb47c8c31bc",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-group-small",
+      "row_id": "outbox:2e8eb3987d9c4902bf470bb47c8c31bc",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "e92f0e63ee494b0386f27ddb59dd4272",
+      "date": "2026-12-01",
+      "event_id": "36dc11bde2244acbbfc3d8db9d0366c1",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:36dc11bde2244acbbfc3d8db9d0366c1",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "2a00d5e26e884acc9c9e26d31a304344",
+      "date": "2026-12-01",
+      "event_id": "37cf67754bb8497cab64ef8d1458f188",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:37cf67754bb8497cab64ef8d1458f188",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "c0c10f9d7311479ca6e16f3bd3e0add0",
+      "date": "2026-12-01",
+      "event_id": "4b1d6a70ca574f3e8d1d185e522cc9c7",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-group-small",
+      "row_id": "outbox:4b1d6a70ca574f3e8d1d185e522cc9c7",
+      "slot": "11:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "9a6bcfba77834e52a9b7687acf10cd66",
+      "date": "2026-12-01",
+      "event_id": "5c802cca9a19477890ebb4e6e1fba328",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:5c802cca9a19477890ebb4e6e1fba328",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "2668276d71ca428c9decb559b5e0ba2c",
+      "date": "2026-12-01",
+      "event_id": "6c5ce68a88884f12837d871e97caee2b",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-group-small",
+      "row_id": "outbox:6c5ce68a88884f12837d871e97caee2b",
+      "slot": "11:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "b22f0f574f554acab28366433e408d3e",
+      "date": "2026-12-01",
+      "event_id": "7ad8934fc3344892862595d806b002a0",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:7ad8934fc3344892862595d806b002a0",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "4f5cf2a00a4a420da4a58ffca4dc4fd0",
+      "date": "2026-12-01",
+      "event_id": "7cc00ae1705e498d9292f296ead5f9ca",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-group-small",
+      "row_id": "outbox:7cc00ae1705e498d9292f296ead5f9ca",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "3dd4c15ce5f44682815df7b5963d7d2a",
+      "date": "2026-12-01",
+      "event_id": "7ecaba4069d94ac89014102ae63acd04",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:7ecaba4069d94ac89014102ae63acd04",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "2a00d5e26e884acc9c9e26d31a304344",
+      "date": "2026-12-01",
+      "event_id": "816fe2b291df43459e20f39c2d5b0a56",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:816fe2b291df43459e20f39c2d5b0a56",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "21586bf6e0a6495c8ad51cf7ca86e8c8",
+      "date": "2026-12-01",
+      "event_id": "853c2316a042422ca560e6142df7ff90",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:853c2316a042422ca560e6142df7ff90",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "21586bf6e0a6495c8ad51cf7ca86e8c8",
+      "date": "2026-12-01",
+      "event_id": "8ae7f74783d24d71a37a5d45d018c33f",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:8ae7f74783d24d71a37a5d45d018c33f",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "67d1a19474464825b5cc2d6197b2ac42",
+      "date": "2026-12-01",
+      "event_id": "943f6c1d43f644d59ba11c6a8a98e7bc",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:943f6c1d43f644d59ba11c6a8a98e7bc",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "636f297850fd490eb036344bf868fbe7",
+      "date": "2026-12-01",
+      "event_id": "9596e9612fc345be9739c1f95a695ed0",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:9596e9612fc345be9739c1f95a695ed0",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "9a6bcfba77834e52a9b7687acf10cd66",
+      "date": "2026-12-01",
+      "event_id": "9b4a1febfbbc40a4af115190bbbd91fc",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:9b4a1febfbbc40a4af115190bbbd91fc",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "3dd4c15ce5f44682815df7b5963d7d2a",
+      "date": "2026-12-01",
+      "event_id": "a392e31ef5fa43b68747e25dced99c5a",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:a392e31ef5fa43b68747e25dced99c5a",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "621090b5354047df91d3ad50abd1e7f2",
+      "date": "2026-12-01",
+      "event_id": "b06ae1ef2aa2470d9027c58b097979a4",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:b06ae1ef2aa2470d9027c58b097979a4",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "67d1a19474464825b5cc2d6197b2ac42",
+      "date": "2026-12-01",
+      "event_id": "b8c24602e95f403f8755996f26d47946",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:b8c24602e95f403f8755996f26d47946",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "ec28d55358934a9b923507c41b29b173",
+      "date": "2026-12-01",
+      "event_id": "b90d4c505a794bd78633d234aeff4684",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:b90d4c505a794bd78633d234aeff4684",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "5b128552e82149f78cd598bbf1df98fe",
+      "date": "2026-12-01",
+      "event_id": "bd2ae6667522469887ffa53cdcf94dd0",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:bd2ae6667522469887ffa53cdcf94dd0",
+      "slot": "11:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "2668276d71ca428c9decb559b5e0ba2c",
+      "date": "2026-12-01",
+      "event_id": "bfe3b1a84565454eac6eedb1dc1a07dc",
+      "event_type": "booking.created",
+      "room_id": "demo-group-small",
+      "row_id": "outbox:bfe3b1a84565454eac6eedb1dc1a07dc",
+      "slot": "11:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "fb22516910a041d09ae21ca979d01c7c",
+      "date": "2026-12-01",
+      "event_id": "c575ee07d2d847c59fe26d039bb5c74b",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:c575ee07d2d847c59fe26d039bb5c74b",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "d3e84fecafe848249f315cf44aa99c91",
+      "date": "2026-12-01",
+      "event_id": "c6431053c0de4636ad612b6275c79e19",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:c6431053c0de4636ad612b6275c79e19",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "621090b5354047df91d3ad50abd1e7f2",
+      "date": "2026-12-01",
+      "event_id": "ca3630bd3891403e9b8848f98999af23",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:ca3630bd3891403e9b8848f98999af23",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "4f5cf2a00a4a420da4a58ffca4dc4fd0",
+      "date": "2026-12-01",
+      "event_id": "cb7761421d1a4fd79c8a8d5664e9c560",
+      "event_type": "booking.created",
+      "room_id": "demo-group-small",
+      "row_id": "outbox:cb7761421d1a4fd79c8a8d5664e9c560",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "22d3cd7c90ba4c649149cd0a990c612b",
+      "date": "2026-12-01",
+      "event_id": "d3008739ea334765a7a3fbde5e75e0e8",
+      "event_type": "booking.created",
+      "room_id": "demo-group-small",
+      "row_id": "outbox:d3008739ea334765a7a3fbde5e75e0e8",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "c1fa7cc5bbf64cdb9d7645522a79c27f",
+      "date": "2026-12-01",
+      "event_id": "d46fa8c1d82c4bbf80237723cf56c526",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:d46fa8c1d82c4bbf80237723cf56c526",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "fd7346173f4147489bc21c92b784c926",
+      "date": "2026-12-01",
+      "event_id": "d94dc484e16241f0b81210a81989c3b9",
+      "event_type": "booking.created",
+      "room_id": "demo-group-small",
+      "row_id": "outbox:d94dc484e16241f0b81210a81989c3b9",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "ec28d55358934a9b923507c41b29b173",
+      "date": "2026-12-01",
+      "event_id": "e2da31c8f7f94310b262e7845c353d55",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:e2da31c8f7f94310b262e7845c353d55",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "676e0647b1454a1493edad0ee4e829d5",
+      "date": "2026-12-01",
+      "event_id": "e2f8bb50fcf9489b94e9b09c8bc41800",
+      "event_type": "booking.created",
+      "room_id": "demo-group-small",
+      "row_id": "outbox:e2f8bb50fcf9489b94e9b09c8bc41800",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "fc20899529c04f16bf914f98cb367442",
+      "date": "2026-12-01",
+      "event_id": "e6c33e8a01e94ed781c9fa9c9c9b1d94",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-group-small",
+      "row_id": "outbox:e6c33e8a01e94ed781c9fa9c9c9b1d94",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "5b128552e82149f78cd598bbf1df98fe",
+      "date": "2026-12-01",
+      "event_id": "eaad62aee7e24da197d9254759272dc3",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:eaad62aee7e24da197d9254759272dc3",
+      "slot": "11:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "c1fa7cc5bbf64cdb9d7645522a79c27f",
+      "date": "2026-12-01",
+      "event_id": "ed1f0b2204c3483989fbf780e697efd0",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:ed1f0b2204c3483989fbf780e697efd0",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "0cad1d36e11045cdb70a6643ffc4312f",
+      "date": "2026-12-01",
+      "event_id": "f0adfcd5143046f7a155dfe0e7badcc5",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-group-small",
+      "row_id": "outbox:f0adfcd5143046f7a155dfe0e7badcc5",
+      "slot": "12:00",
+      "status": "SIMULATED"
+    },
+    {
+      "booking_id": "c0c10f9d7311479ca6e16f3bd3e0add0",
+      "date": "2026-12-01",
+      "event_id": "f797a5026b0d41e1a1ee5558cb8338ac",
+      "event_type": "booking.created",
+      "room_id": "demo-group-small",
+      "row_id": "outbox:f797a5026b0d41e1a1ee5558cb8338ac",
+      "slot": "11:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "b22f0f574f554acab28366433e408d3e",
+      "date": "2026-12-01",
+      "event_id": "fa3574a8524446c9bcf90242953ecd0d",
+      "event_type": "booking.created",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:fa3574a8524446c9bcf90242953ecd0d",
+      "slot": "14:00",
+      "status": "SUPPRESSED"
+    },
+    {
+      "booking_id": "fb22516910a041d09ae21ca979d01c7c",
+      "date": "2026-12-01",
+      "event_id": "fd35c999e5e14d688a1d847eb382c9e4",
+      "event_type": "booking.cancelled",
+      "room_id": "demo-library-study",
+      "row_id": "outbox:fd35c999e5e14d688a1d847eb382c9e4",
+      "slot": "14:00",
+      "status": "SIMULATED"
+    }
+  ],
+  "partition": "date:2026-12-01",
+  "queried_prefixes": [
+    "booking:",
+    "slot:",
+    "outbox:",
+    "notification:"
+  ],
+  "read_only": true,
+  "requested_booking_ids": [
+    "0cad1d36e11045cdb70a6643ffc4312f",
+    "21586bf6e0a6495c8ad51cf7ca86e8c8",
+    "22d3cd7c90ba4c649149cd0a990c612b",
+    "2668276d71ca428c9decb559b5e0ba2c",
+    "2a00d5e26e884acc9c9e26d31a304344",
+    "3dd4c15ce5f44682815df7b5963d7d2a",
+    "4f5cf2a00a4a420da4a58ffca4dc4fd0",
+    "5b128552e82149f78cd598bbf1df98fe",
+    "621090b5354047df91d3ad50abd1e7f2",
+    "636f297850fd490eb036344bf868fbe7",
+    "676e0647b1454a1493edad0ee4e829d5",
+    "67d1a19474464825b5cc2d6197b2ac42",
+    "9a6bcfba77834e52a9b7687acf10cd66",
+    "b22f0f574f554acab28366433e408d3e",
+    "c0c10f9d7311479ca6e16f3bd3e0add0",
+    "c1fa7cc5bbf64cdb9d7645522a79c27f",
+    "d3e84fecafe848249f315cf44aa99c91",
+    "e92f0e63ee494b0386f27ddb59dd4272",
+    "ec28d55358934a9b923507c41b29b173",
+    "fb22516910a041d09ae21ca979d01c7c",
+    "fc20899529c04f16bf914f98cb367442",
+    "fd7346173f4147489bc21c92b784c926"
+  ],
+  "slots": [
+    {
+      "allocation": 0,
+      "date": "2026-12-01",
+      "room_id": "demo-group-small",
+      "row_id": "slot:demo-group-small:11:00",
+      "slot": "11:00"
+    },
+    {
+      "allocation": 0,
+      "date": "2026-12-01",
+      "room_id": "demo-group-small",
+      "row_id": "slot:demo-group-small:12:00",
+      "slot": "12:00"
+    },
+    {
+      "allocation": 0,
+      "date": "2026-12-01",
+      "room_id": "demo-group-small",
+      "row_id": "slot:demo-group-small:14:00",
+      "slot": "14:00"
+    },
+    {
+      "allocation": 0,
+      "date": "2026-12-01",
+      "room_id": "demo-library-study",
+      "row_id": "slot:demo-library-study:11:00",
+      "slot": "11:00"
+    },
+    {
+      "allocation": 0,
+      "date": "2026-12-01",
+      "room_id": "demo-library-study",
+      "row_id": "slot:demo-library-study:14:00",
+      "slot": "14:00"
+    }
+  ],
+  "status": "OBSERVED",
+  "terminal_events_without_receipt": [],
+  "transport_note": "Same reviewed MI-only read probe; short no-shell command, compressed code streamed in wrapped stdin chunks using the installed CLI. No operator role, application endpoint or persistent source modification."
+}

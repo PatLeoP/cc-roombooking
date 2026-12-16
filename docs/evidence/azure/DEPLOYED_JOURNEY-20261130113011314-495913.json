@@ -1,0 +1,168 @@
+{
+  "status": "PASSED",
+  "started_at": "2026-11-30T11:30:11.314Z",
+  "actual_origin": "https://roomdemo6ac741-web.purplesky-9e467949.spaincentral.azurecontainerapps.io",
+  "deployment_run_id": "88d766a5-eb2b-4de5-88d8-6a6d8600ec36",
+  "image": "roomdemo6ac741acr.azurecr.io/campus-booking:run-88d766a5eb2b4de5",
+  "image_digest": "sha256:672abd546b7968909ed81c3968ed6ea35cce243be1cee818df0c054b53ab5f91",
+  "ready_revision": "roomdemo6ac741-web--0000001",
+  "infrastructure_verified_at": "2026-11-30T11:28:18.443339+00:00",
+  "fictional_data_only": true,
+  "slot": "15:00",
+  "day": "2026-12-01",
+  "steps": [
+    {
+      "name": "live_azure_numeric_capacity_desc",
+      "observed_at": "2026-11-30T11:30:15.635Z",
+      "ordered_capacities": [
+        12,
+        8,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "two_fresh_fictional_sessions",
+      "observed_at": "2026-11-30T11:30:23.911Z"
+    },
+    {
+      "name": "shared_capacity_and_real_stale_conflict",
+      "observed_at": "2026-11-30T11:30:28.820Z",
+      "capacity": 4,
+      "allocations": [
+        3,
+        1
+      ],
+      "stale_status": 409
+    },
+    {
+      "name": "availability_first_order_matches_live_api",
+      "observed_at": "2026-11-30T11:30:33.210Z",
+      "ordered_room_ids": [
+        "demo-library-quiet",
+        "demo-library-study"
+      ]
+    },
+    {
+      "name": "owner_cancellation_releases_only_own_seats",
+      "observed_at": "2026-11-30T11:30:38.906Z"
+    },
+    {
+      "name": "exclusive_group_uses_whole_capacity",
+      "observed_at": "2026-11-30T11:30:42.662Z",
+      "party_size": 1,
+      "allocation": 4,
+      "second_group_status": 409
+    },
+    {
+      "name": "browser_reload_retains_saved_own_booking",
+      "observed_at": "2026-11-30T11:30:45.784Z",
+      "booking_id": "b5e92de768d64c6c9226086d6c1b2e62",
+      "notification_status": "PENDING"
+    },
+    {
+      "name": "main_live_journey_complete",
+      "observed_at": "2026-11-30T11:31:20.297Z"
+    }
+  ],
+  "created_bookings": [
+    {
+      "account_alias": "A",
+      "booking_id": "c1990eb1cb5548439f6cd9a529ae8266",
+      "room_id": "demo-library-study",
+      "date": "2026-12-01",
+      "slot": "15:00",
+      "party_size": 3,
+      "allocation": 3,
+      "booking_mode": "shared_seats",
+      "status": "CONFIRMED",
+      "notification_status": "PENDING"
+    },
+    {
+      "account_alias": "B",
+      "booking_id": "7d01ccd2e2cc43c49065ea43e6b0dd10",
+      "room_id": "demo-library-study",
+      "date": "2026-12-01",
+      "slot": "15:00",
+      "party_size": 1,
+      "allocation": 1,
+      "booking_mode": "shared_seats",
+      "status": "CONFIRMED",
+      "notification_status": "PENDING"
+    },
+    {
+      "account_alias": "A",
+      "booking_id": "b5e92de768d64c6c9226086d6c1b2e62",
+      "room_id": "demo-group-small",
+      "date": "2026-12-01",
+      "slot": "15:00",
+      "party_size": 1,
+      "allocation": 4,
+      "booking_mode": "exclusive_room",
+      "status": "CONFIRMED",
+      "notification_status": "PENDING"
+    }
+  ],
+  "notification": {
+    "requested_poll_seconds": 180,
+    "outcome": "SIMULATED",
+    "delivery_claim": "Simulation status only; no email delivery claim.",
+    "observed_at": "2026-11-30T11:31:27.737Z",
+    "timed_out": false
+  },
+  "cleanup": {
+    "attempted": true,
+    "cancelled_own_booking_ids": [
+      "b5e92de768d64c6c9226086d6c1b2e62",
+      "7d01ccd2e2cc43c49065ea43e6b0dd10"
+    ],
+    "already_cancelled_booking_ids": [
+      "c1990eb1cb5548439f6cd9a529ae8266"
+    ],
+    "remaining_active_own_booking_ids": [],
+    "verification": {
+      "A": "VERIFIED_NO_ACTIVE_RECORDING_BOOKINGS",
+      "B": "VERIFIED_NO_ACTIVE_RECORDING_BOOKINGS"
+    },
+    "errors": [],
+    "logout": {
+      "A": 204,
+      "B": 204
+    }
+  },
+  "limitations": [
+    "Browser reload persistence is not a revision restart.",
+    "An observed receipt status is not the Azure invocation log.",
+    "The main video contains the live page viewport; its exact URL and revision are retained in this JSON, not a fabricated address bar.",
+    "Fictional accounts/history remain until the already-authorized managed-data teardown."
+  ],
+  "selected_room_ids": [
+    "demo-library-study",
+    "demo-group-small"
+  ],
+  "browser": {
+    "channel": "chrome",
+    "version": "158.0.8127.38",
+    "primary_viewport": {
+      "width": 1440,
+      "height": 960
+    },
+    "mobile_width": 375
+  },
+  "saved_own_booking": {
+    "account_alias": "A",
+    "booking_id": "b5e92de768d64c6c9226086d6c1b2e62",
+    "room_id": "demo-group-small",
+    "date": "2026-12-01",
+    "slot": "15:00",
+    "party_size": 1,
+    "allocation": 4,
+    "booking_mode": "exclusive_room",
+    "status": "CONFIRMED",
+    "notification_status": "PENDING"
+  },
+  "actual_page_url": "https://roomdemo6ac741-web.purplesky-9e467949.spaincentral.azurecontainerapps.io/?date=2026-12-01&slot=15%3A00&party_size=1&sort=availability&booking_mode=exclusive_room",
+  "main_recording_elapsed_seconds": 71.72,
+  "video_path": "docs/evidence/azure/deployed-journey-20261130113011314-495913.webm",
+  "completed_at": "2026-11-30T11:31:28.666Z"
+}

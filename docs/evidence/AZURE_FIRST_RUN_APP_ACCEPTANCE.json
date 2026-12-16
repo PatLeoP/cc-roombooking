@@ -1,0 +1,1511 @@
+{
+  "cleanup": {
+    "cancelled": 1,
+    "failures": [],
+    "logout": [
+      {
+        "account": "A",
+        "status": 204
+      },
+      {
+        "account": "B",
+        "status": 204
+      }
+    ],
+    "remaining_active_booking_ids": [],
+    "stage": "finally",
+    "status": "PASS"
+  },
+  "core": {
+    "baseline": [
+      {
+        "available": true,
+        "remaining_seats": 4,
+        "room_id": "demo-library-study",
+        "slot": "10:00"
+      },
+      {
+        "available": true,
+        "remaining_seats": 4,
+        "room_id": "demo-library-study",
+        "slot": "11:00"
+      },
+      {
+        "available": true,
+        "remaining_seats": 4,
+        "room_id": "demo-library-study",
+        "slot": "12:00"
+      },
+      {
+        "available": true,
+        "remaining_seats": null,
+        "room_id": "demo-group-small",
+        "slot": "10:00"
+      },
+      {
+        "available": true,
+        "remaining_seats": null,
+        "room_id": "demo-group-small",
+        "slot": "11:00"
+      },
+      {
+        "available": true,
+        "remaining_seats": null,
+        "room_id": "demo-group-small",
+        "slot": "12:00"
+      }
+    ],
+    "checks": [
+      {
+        "check": "production_security_headers",
+        "passed": true
+      },
+      {
+        "check": "ready_uses_managed_azure_storage",
+        "passed": true
+      },
+      {
+        "check": "html_fictional_context",
+        "passed": true
+      },
+      {
+        "check": "static_asset:app.js",
+        "passed": true
+      },
+      {
+        "check": "static_asset:styles.css",
+        "passed": true
+      },
+      {
+        "check": "exact_fictional_catalog_before_writes",
+        "passed": true
+      },
+      {
+        "check": "catalog_timezone",
+        "passed": true
+      },
+      {
+        "check": "future_date_within_horizon",
+        "passed": true
+      },
+      {
+        "check": "selected_slot_unambiguous",
+        "passed": true
+      },
+      {
+        "check": "selected_slot_empty_before_writes",
+        "passed": true
+      },
+      {
+        "check": "selected_slot_unambiguous",
+        "passed": true
+      },
+      {
+        "check": "selected_slot_empty_before_writes",
+        "passed": true
+      },
+      {
+        "check": "selected_slot_unambiguous",
+        "passed": true
+      },
+      {
+        "check": "selected_slot_empty_before_writes",
+        "passed": true
+      },
+      {
+        "check": "selected_slot_unambiguous",
+        "passed": true
+      },
+      {
+        "check": "selected_slot_empty_before_writes",
+        "passed": true
+      },
+      {
+        "check": "selected_slot_unambiguous",
+        "passed": true
+      },
+      {
+        "check": "selected_slot_empty_before_writes",
+        "passed": true
+      },
+      {
+        "check": "selected_slot_unambiguous",
+        "passed": true
+      },
+      {
+        "check": "selected_slot_empty_before_writes",
+        "passed": true
+      },
+      {
+        "check": "production_cookie:A",
+        "passed": true
+      },
+      {
+        "check": "fresh_account_has_no_bookings:A",
+        "passed": true
+      },
+      {
+        "check": "production_cookie:B",
+        "passed": true
+      },
+      {
+        "check": "fresh_account_has_no_bookings:B",
+        "passed": true
+      },
+      {
+        "check": "public_search_fictional_marker",
+        "passed": true
+      },
+      {
+        "check": "public_search_shape",
+        "passed": true
+      },
+      {
+        "check": "public_search_has_no_private_fields",
+        "passed": true
+      },
+      {
+        "check": "public_search_has_no_test_private_values",
+        "passed": true
+      },
+      {
+        "check": "numeric_stable_order:capacity_asc",
+        "passed": true
+      },
+      {
+        "check": "public_search_fictional_marker",
+        "passed": true
+      },
+      {
+        "check": "public_search_shape",
+        "passed": true
+      },
+      {
+        "check": "public_search_has_no_private_fields",
+        "passed": true
+      },
+      {
+        "check": "public_search_has_no_test_private_values",
+        "passed": true
+      },
+      {
+        "check": "numeric_stable_order:capacity_desc",
+        "passed": true
+      },
+      {
+        "check": "public_search_fictional_marker",
+        "passed": true
+      },
+      {
+        "check": "public_search_shape",
+        "passed": true
+      },
+      {
+        "check": "public_search_has_no_private_fields",
+        "passed": true
+      },
+      {
+        "check": "public_search_has_no_test_private_values",
+        "passed": true
+      },
+      {
+        "check": "numeric_stable_order:availability",
+        "passed": true
+      },
+      {
+        "check": "public_search_fictional_marker",
+        "passed": true
+      },
+      {
+        "check": "public_search_shape",
+        "passed": true
+      },
+      {
+        "check": "public_search_has_no_private_fields",
+        "passed": true
+      },
+      {
+        "check": "public_search_has_no_test_private_values",
+        "passed": true
+      },
+      {
+        "check": "mode_filter_independent",
+        "passed": true
+      },
+      {
+        "check": "replay_one_booking",
+        "passed": true
+      },
+      {
+        "check": "public_search_fictional_marker",
+        "passed": true
+      },
+      {
+        "check": "public_search_shape",
+        "passed": true
+      },
+      {
+        "check": "public_search_has_no_private_fields",
+        "passed": true
+      },
+      {
+        "check": "public_search_has_no_test_private_values",
+        "passed": true
+      },
+      {
+        "check": "full_library_unavailable",
+        "passed": true
+      },
+      {
+        "check": "occupied_group_unavailable",
+        "passed": true
+      },
+      {
+        "check": "availability_first_after_writes",
+        "passed": true
+      },
+      {
+        "check": "public_search_fictional_marker",
+        "passed": true
+      },
+      {
+        "check": "public_search_shape",
+        "passed": true
+      },
+      {
+        "check": "public_search_has_no_private_fields",
+        "passed": true
+      },
+      {
+        "check": "public_search_has_no_test_private_values",
+        "passed": true
+      },
+      {
+        "check": "available_filter_excludes_occupied",
+        "passed": true
+      },
+      {
+        "check": "two_user_private_lists",
+        "passed": true
+      },
+      {
+        "check": "http_observed_allocation_invariant:shared_and_exclusive_full:demo-library-study",
+        "passed": true
+      },
+      {
+        "check": "http_observed_allocation_invariant:shared_and_exclusive_full:demo-group-small",
+        "passed": true
+      },
+      {
+        "check": "cancelled_replay_does_not_allocate",
+        "passed": true
+      },
+      {
+        "check": "http_observed_allocation_invariant:sequential_capacity_restored:demo-library-study",
+        "passed": true
+      },
+      {
+        "check": "http_observed_allocation_invariant:sequential_capacity_restored:demo-group-small",
+        "passed": true
+      },
+      {
+        "check": "separate_process_exclusion:demo-library-study",
+        "passed": true
+      },
+      {
+        "check": "separate_process_exclusion:demo-group-small",
+        "passed": true
+      },
+      {
+        "check": "http_observed_allocation_invariant:separate_process_winners:demo-library-study",
+        "passed": true
+      },
+      {
+        "check": "http_observed_allocation_invariant:separate_process_winners:demo-group-small",
+        "passed": true
+      },
+      {
+        "check": "separate_process_idempotent_retries:demo-library-study",
+        "passed": true
+      },
+      {
+        "check": "separate_process_idempotent_retries:demo-group-small",
+        "passed": true
+      },
+      {
+        "check": "separate_process_double_cancel_success",
+        "passed": true
+      },
+      {
+        "check": "separate_process_mixed_create_statuses",
+        "passed": true
+      },
+      {
+        "check": "http_observed_allocation_invariant:mixed_create_cancel_retry:demo-library-study",
+        "passed": true
+      },
+      {
+        "check": "http_observed_allocation_invariant:mixed_create_cancel_retry:demo-group-small",
+        "passed": true
+      },
+      {
+        "check": "only_worker_can_remain_active",
+        "passed": true
+      },
+      {
+        "check": "http_observed_allocation_invariant:race_capacity_restored:demo-library-study",
+        "passed": true
+      },
+      {
+        "check": "http_observed_allocation_invariant:race_capacity_restored:demo-group-small",
+        "passed": true
+      }
+    ],
+    "future_date": "2026-12-01",
+    "invariant_observations": [
+      {
+        "observations": [
+          {
+            "active_allocation": 4,
+            "active_own_records": 2,
+            "observed_available": false,
+            "observed_remaining_seats": 0,
+            "room_id": "demo-library-study",
+            "slot": "10:00"
+          },
+          {
+            "active_allocation": 4,
+            "active_own_records": 1,
+            "observed_available": false,
+            "observed_remaining_seats": null,
+            "room_id": "demo-group-small",
+            "slot": "10:00"
+          }
+        ],
+        "stage": "shared_and_exclusive_full"
+      },
+      {
+        "observations": [
+          {
+            "active_allocation": 0,
+            "active_own_records": 0,
+            "observed_available": true,
+            "observed_remaining_seats": 4,
+            "room_id": "demo-library-study",
+            "slot": "10:00"
+          },
+          {
+            "active_allocation": 0,
+            "active_own_records": 0,
+            "observed_available": true,
+            "observed_remaining_seats": null,
+            "room_id": "demo-group-small",
+            "slot": "10:00"
+          }
+        ],
+        "stage": "sequential_capacity_restored"
+      },
+      {
+        "observations": [
+          {
+            "active_allocation": 3,
+            "active_own_records": 1,
+            "observed_available": true,
+            "observed_remaining_seats": 1,
+            "room_id": "demo-library-study",
+            "slot": "11:00"
+          },
+          {
+            "active_allocation": 4,
+            "active_own_records": 1,
+            "observed_available": false,
+            "observed_remaining_seats": null,
+            "room_id": "demo-group-small",
+            "slot": "11:00"
+          }
+        ],
+        "stage": "separate_process_winners"
+      },
+      {
+        "observations": [
+          {
+            "active_allocation": 4,
+            "active_own_records": 1,
+            "observed_available": false,
+            "observed_remaining_seats": 0,
+            "room_id": "demo-library-study",
+            "slot": "11:00"
+          },
+          {
+            "active_allocation": 4,
+            "active_own_records": 1,
+            "observed_available": false,
+            "observed_remaining_seats": null,
+            "room_id": "demo-group-small",
+            "slot": "11:00"
+          }
+        ],
+        "stage": "mixed_create_cancel_retry"
+      },
+      {
+        "observations": [
+          {
+            "active_allocation": 0,
+            "active_own_records": 0,
+            "observed_available": true,
+            "observed_remaining_seats": 4,
+            "room_id": "demo-library-study",
+            "slot": "11:00"
+          },
+          {
+            "active_allocation": 0,
+            "active_own_records": 0,
+            "observed_available": true,
+            "observed_remaining_seats": null,
+            "room_id": "demo-group-small",
+            "slot": "11:00"
+          }
+        ],
+        "stage": "race_capacity_restored"
+      }
+    ],
+    "ordered_ids": {
+      "availability": [
+        "demo-group-small",
+        "demo-library-study",
+        "demo-group-large",
+        "demo-library-quiet"
+      ],
+      "capacity_asc": [
+        "demo-group-small",
+        "demo-library-study",
+        "demo-group-large",
+        "demo-library-quiet"
+      ],
+      "capacity_desc": [
+        "demo-library-quiet",
+        "demo-group-large",
+        "demo-group-small",
+        "demo-library-study"
+      ]
+    },
+    "pre_worker_cleanup": {
+      "cancelled": 2,
+      "failures": [],
+      "remaining_active_booking_ids": [],
+      "stage": "before_worker"
+    },
+    "separate_process_results": [
+      {
+        "label": "library-create-0",
+        "method": "POST",
+        "metric": {
+          "elapsed_ms": 307.934,
+          "method": "POST",
+          "name": "race:POST",
+          "status": 409
+        },
+        "room_id": "demo-library-study",
+        "status": 409
+      },
+      {
+        "booking_id": "17836e5dcb0c45c383db1d249226b7b1",
+        "label": "library-create-1",
+        "method": "POST",
+        "metric": {
+          "elapsed_ms": 307.931,
+          "method": "POST",
+          "name": "race:POST",
+          "status": 201
+        },
+        "room_id": "demo-library-study",
+        "status": 201
+      },
+      {
+        "label": "group-create-1",
+        "method": "POST",
+        "metric": {
+          "elapsed_ms": 392.298,
+          "method": "POST",
+          "name": "race:POST",
+          "status": 409
+        },
+        "room_id": "demo-group-small",
+        "status": 409
+      },
+      {
+        "booking_id": "df42c2ea04ac441e880d18011a98ae05",
+        "label": "group-create-0",
+        "method": "POST",
+        "metric": {
+          "elapsed_ms": 392.311,
+          "method": "POST",
+          "name": "race:POST",
+          "status": 201
+        },
+        "room_id": "demo-group-small",
+        "status": 201
+      },
+      {
+        "booking_id": "17836e5dcb0c45c383db1d249226b7b1",
+        "label": "library-create-1-retry-1",
+        "method": "POST",
+        "metric": {
+          "elapsed_ms": 251.663,
+          "method": "POST",
+          "name": "race:POST",
+          "status": 200
+        },
+        "room_id": "demo-library-study",
+        "status": 200
+      },
+      {
+        "booking_id": "17836e5dcb0c45c383db1d249226b7b1",
+        "label": "library-create-1-retry-0",
+        "method": "POST",
+        "metric": {
+          "elapsed_ms": 251.677,
+          "method": "POST",
+          "name": "race:POST",
+          "status": 200
+        },
+        "room_id": "demo-library-study",
+        "status": 200
+      },
+      {
+        "booking_id": "df42c2ea04ac441e880d18011a98ae05",
+        "label": "group-create-0-retry-1",
+        "method": "POST",
+        "metric": {
+          "elapsed_ms": 284.205,
+          "method": "POST",
+          "name": "race:POST",
+          "status": 200
+        },
+        "room_id": "demo-group-small",
+        "status": 200
+      },
+      {
+        "booking_id": "df42c2ea04ac441e880d18011a98ae05",
+        "label": "group-create-0-retry-0",
+        "method": "POST",
+        "metric": {
+          "elapsed_ms": 284.255,
+          "method": "POST",
+          "name": "race:POST",
+          "status": 200
+        },
+        "room_id": "demo-group-small",
+        "status": 200
+      },
+      {
+        "booking_id": "17836e5dcb0c45c383db1d249226b7b1",
+        "label": "demo-library-study-cancel-0",
+        "method": "DELETE",
+        "metric": {
+          "elapsed_ms": 235.601,
+          "method": "DELETE",
+          "name": "race:DELETE",
+          "status": 200
+        },
+        "room_id": "demo-library-study",
+        "status": 200
+      },
+      {
+        "booking_id": "df42c2ea04ac441e880d18011a98ae05",
+        "label": "demo-group-small-cancel-1",
+        "method": "DELETE",
+        "metric": {
+          "elapsed_ms": 235.485,
+          "method": "DELETE",
+          "name": "race:DELETE",
+          "status": 200
+        },
+        "room_id": "demo-group-small",
+        "status": 200
+      },
+      {
+        "booking_id": "17836e5dcb0c45c383db1d249226b7b1",
+        "label": "demo-library-study-cancel-1",
+        "method": "DELETE",
+        "metric": {
+          "elapsed_ms": 277.943,
+          "method": "DELETE",
+          "name": "race:DELETE",
+          "status": 200
+        },
+        "room_id": "demo-library-study",
+        "status": 200
+      },
+      {
+        "booking_id": "df42c2ea04ac441e880d18011a98ae05",
+        "label": "demo-group-small-cancel-0",
+        "method": "DELETE",
+        "metric": {
+          "elapsed_ms": 371.807,
+          "method": "DELETE",
+          "name": "race:DELETE",
+          "status": 200
+        },
+        "room_id": "demo-group-small",
+        "status": 200
+      },
+      {
+        "booking_id": "befe83368c414bb28b91b1a8c8e436a4",
+        "label": "demo-library-study-replacement-0",
+        "method": "POST",
+        "metric": {
+          "elapsed_ms": 406.031,
+          "method": "POST",
+          "name": "race:POST",
+          "status": 201
+        },
+        "room_id": "demo-library-study",
+        "status": 201
+      },
+      {
+        "booking_id": "befe83368c414bb28b91b1a8c8e436a4",
+        "label": "demo-library-study-replacement-1",
+        "method": "POST",
+        "metric": {
+          "elapsed_ms": 439.998,
+          "method": "POST",
+          "name": "race:POST",
+          "status": 200
+        },
+        "room_id": "demo-library-study",
+        "status": 200
+      },
+      {
+        "booking_id": "1cfdead33d134b2d964b90febdd64680",
+        "label": "demo-group-small-replacement-0",
+        "method": "POST",
+        "metric": {
+          "elapsed_ms": 466.518,
+          "method": "POST",
+          "name": "race:POST",
+          "status": 201
+        },
+        "room_id": "demo-group-small",
+        "status": 201
+      },
+      {
+        "booking_id": "1cfdead33d134b2d964b90febdd64680",
+        "label": "demo-group-small-replacement-1",
+        "method": "POST",
+        "metric": {
+          "elapsed_ms": 483.657,
+          "method": "POST",
+          "name": "race:POST",
+          "status": 200
+        },
+        "room_id": "demo-group-small",
+        "status": 200
+      }
+    ],
+    "status": "PASS"
+  },
+  "deployment": {
+    "budget_currency_match": true,
+    "deployment_id": "438059ae-b022-4b4d-b0dc-03d33f6abbdd",
+    "origin": "https://roomdemo542f56-web.greenmeadow-413c38df.spaincentral.azurecontainerapps.io",
+    "region": "spaincentral",
+    "saved_deployment_status": "DEPLOYED_UNVERIFIED",
+    "scope_limit": "State validation is not an independent Azure ownership/registry/trigger observation.",
+    "source_sha256": "7b39a1d5922cf22240bba714f95f5289d2029bab38aaf40bdd5b28df3225a26e",
+    "target_fingerprint_match": true
+  },
+  "environment": "Actual approved HTTPS Azure app; no local storage substitute",
+  "finished_utc": "2026-11-30T09:30:28.161213+00:00",
+  "http": {
+    "latency_limit": "Functional acceptance timings, includes cold starts/auth/polling; not the separate warm load benchmark.",
+    "operations": [
+      {
+        "elapsed_ms": 117.33,
+        "method": "GET",
+        "name": "health_live",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 28.23,
+        "method": "GET",
+        "name": "health_ready",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 42.659,
+        "method": "GET",
+        "name": "html",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 155.654,
+        "method": "GET",
+        "name": "static:app.js",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 33.907,
+        "method": "GET",
+        "name": "static:styles.css",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 101.562,
+        "method": "GET",
+        "name": "catalog",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 32.2,
+        "method": "GET",
+        "name": "availability",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 31.661,
+        "method": "GET",
+        "name": "anonymous_list_rejected",
+        "status": 401
+      },
+      {
+        "elapsed_ms": 31.443,
+        "method": "POST",
+        "name": "anonymous_create_rejected",
+        "status": 401
+      },
+      {
+        "elapsed_ms": 24.185,
+        "method": "POST",
+        "name": "foreign_origin_login_rejected",
+        "status": 403
+      },
+      {
+        "elapsed_ms": 22.82,
+        "method": "GET",
+        "name": "invalid_sort_rejected",
+        "status": 422
+      },
+      {
+        "elapsed_ms": 972.558,
+        "method": "POST",
+        "name": "register:A",
+        "status": 201
+      },
+      {
+        "elapsed_ms": 570.964,
+        "method": "POST",
+        "name": "login:A",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 44.027,
+        "method": "GET",
+        "name": "own_bookings",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 736.454,
+        "method": "POST",
+        "name": "register:B",
+        "status": 201
+      },
+      {
+        "elapsed_ms": 753.524,
+        "method": "POST",
+        "name": "login:B",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 118.705,
+        "method": "GET",
+        "name": "own_bookings",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 128.846,
+        "method": "GET",
+        "name": "search:capacity_asc",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 59.216,
+        "method": "GET",
+        "name": "search:capacity_desc",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 193.118,
+        "method": "GET",
+        "name": "search:availability",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 31.964,
+        "method": "GET",
+        "name": "search:availability",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 67.983,
+        "method": "POST",
+        "name": "missing_csrf_rejected",
+        "status": 403
+      },
+      {
+        "elapsed_ms": 26.918,
+        "method": "POST",
+        "name": "foreign_origin_create_rejected",
+        "status": 403
+      },
+      {
+        "elapsed_ms": 138.545,
+        "method": "POST",
+        "name": "forged_owner_rejected",
+        "status": 422
+      },
+      {
+        "elapsed_ms": 50.012,
+        "method": "POST",
+        "name": "other_session_csrf_rejected",
+        "status": 403
+      },
+      {
+        "elapsed_ms": 146.701,
+        "method": "POST",
+        "name": "library_three_seats",
+        "status": 201
+      },
+      {
+        "elapsed_ms": 54.249,
+        "method": "POST",
+        "name": "same_key_replay",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 128.535,
+        "method": "POST",
+        "name": "library_last_seat",
+        "status": 201
+      },
+      {
+        "elapsed_ms": 143.601,
+        "method": "POST",
+        "name": "library_full_conflict",
+        "status": 409
+      },
+      {
+        "elapsed_ms": 195.963,
+        "method": "POST",
+        "name": "exclusive_group",
+        "status": 201
+      },
+      {
+        "elapsed_ms": 77.849,
+        "method": "POST",
+        "name": "exclusive_group_conflict",
+        "status": 409
+      },
+      {
+        "elapsed_ms": 40.768,
+        "method": "GET",
+        "name": "search:availability",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 39.199,
+        "method": "GET",
+        "name": "search:availability",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 169.961,
+        "method": "GET",
+        "name": "own_bookings",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 153.353,
+        "method": "GET",
+        "name": "own_bookings",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 59.943,
+        "method": "DELETE",
+        "name": "other_owner_cancel_rejected",
+        "status": 404
+      },
+      {
+        "elapsed_ms": 112.89,
+        "method": "GET",
+        "name": "own_bookings",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 199.702,
+        "method": "GET",
+        "name": "own_bookings",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 51.006,
+        "method": "GET",
+        "name": "availability",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 67.097,
+        "method": "DELETE",
+        "name": "cancel_library",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 41.415,
+        "method": "DELETE",
+        "name": "repeat_cancel_library",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 62.074,
+        "method": "POST",
+        "name": "cancelled_request_replay",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 69.878,
+        "method": "DELETE",
+        "name": "cancel_last_library_seat",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 97.738,
+        "method": "DELETE",
+        "name": "cancel_group",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 135.417,
+        "method": "DELETE",
+        "name": "repeat_cancel_group",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 93.377,
+        "method": "GET",
+        "name": "own_bookings",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 102.385,
+        "method": "GET",
+        "name": "own_bookings",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 55.218,
+        "method": "GET",
+        "name": "availability",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 307.934,
+        "method": "POST",
+        "name": "race:POST",
+        "status": 409
+      },
+      {
+        "elapsed_ms": 307.931,
+        "method": "POST",
+        "name": "race:POST",
+        "status": 201
+      },
+      {
+        "elapsed_ms": 392.298,
+        "method": "POST",
+        "name": "race:POST",
+        "status": 409
+      },
+      {
+        "elapsed_ms": 392.311,
+        "method": "POST",
+        "name": "race:POST",
+        "status": 201
+      },
+      {
+        "elapsed_ms": 87.647,
+        "method": "GET",
+        "name": "own_bookings",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 137.11,
+        "method": "GET",
+        "name": "own_bookings",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 61.181,
+        "method": "GET",
+        "name": "availability",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 251.663,
+        "method": "POST",
+        "name": "race:POST",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 251.677,
+        "method": "POST",
+        "name": "race:POST",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 284.205,
+        "method": "POST",
+        "name": "race:POST",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 284.255,
+        "method": "POST",
+        "name": "race:POST",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 235.601,
+        "method": "DELETE",
+        "name": "race:DELETE",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 235.485,
+        "method": "DELETE",
+        "name": "race:DELETE",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 277.943,
+        "method": "DELETE",
+        "name": "race:DELETE",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 371.807,
+        "method": "DELETE",
+        "name": "race:DELETE",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 406.031,
+        "method": "POST",
+        "name": "race:POST",
+        "status": 201
+      },
+      {
+        "elapsed_ms": 439.998,
+        "method": "POST",
+        "name": "race:POST",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 466.518,
+        "method": "POST",
+        "name": "race:POST",
+        "status": 201
+      },
+      {
+        "elapsed_ms": 483.657,
+        "method": "POST",
+        "name": "race:POST",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 62.225,
+        "method": "POST",
+        "name": "post_race_reconcile",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 46.062,
+        "method": "POST",
+        "name": "post_race_reconcile",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 42.5,
+        "method": "GET",
+        "name": "own_bookings",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 42.79,
+        "method": "GET",
+        "name": "own_bookings",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 35.411,
+        "method": "GET",
+        "name": "availability",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 65.376,
+        "method": "GET",
+        "name": "before_worker:list",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 97.207,
+        "method": "DELETE",
+        "name": "before_worker:cancel",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 71.17,
+        "method": "DELETE",
+        "name": "before_worker:cancel",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 136.497,
+        "method": "GET",
+        "name": "before_worker:verify",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 90.206,
+        "method": "GET",
+        "name": "before_worker:list",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 83.936,
+        "method": "GET",
+        "name": "before_worker:verify",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 89.07,
+        "method": "GET",
+        "name": "own_bookings",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 164.461,
+        "method": "GET",
+        "name": "own_bookings",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 79.611,
+        "method": "GET",
+        "name": "availability",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 109.92,
+        "method": "POST",
+        "name": "worker_booking",
+        "status": 201
+      },
+      {
+        "elapsed_ms": 121.974,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 157.8,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 163.552,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 237.308,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 138.936,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 206.771,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 164.593,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 154.663,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 133.661,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 174.317,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 173.143,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 335.78,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 210.644,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 172.342,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 149.927,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 177.338,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 175.567,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 208.579,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 199.795,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 213.679,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 235.059,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 275.721,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 168.784,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 165.752,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 228.116,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 225.608,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 193.576,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 217.606,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 388.454,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 232.483,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 333.527,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 148.27,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 206.156,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 179.62,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 375.886,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 207.672,
+        "method": "GET",
+        "name": "worker:poll",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 89.301,
+        "method": "GET",
+        "name": "finally:list",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 92.998,
+        "method": "DELETE",
+        "name": "finally:cancel",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 128.401,
+        "method": "GET",
+        "name": "finally:verify",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 202.122,
+        "method": "GET",
+        "name": "finally:list",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 112.388,
+        "method": "GET",
+        "name": "finally:verify",
+        "status": 200
+      },
+      {
+        "elapsed_ms": 60.75,
+        "method": "POST",
+        "name": "logout:A",
+        "status": 204
+      },
+      {
+        "elapsed_ms": 44.696,
+        "method": "POST",
+        "name": "logout:B",
+        "status": 204
+      }
+    ],
+    "p95_ms": 406.031,
+    "request_count": 125,
+    "statuses": {
+      "200": 100,
+      "201": 10,
+      "204": 2,
+      "401": 2,
+      "403": 4,
+      "404": 1,
+      "409": 4,
+      "422": 2
+    },
+    "unexpected_5xx": 0
+  },
+  "limits": [
+    "No secrets/cookies/CSRF/email/account IDs are retained.",
+    "Fresh fictional accounts remain until project resource teardown; no account deletion endpoint exists.",
+    "HTTP observed aggregate/history consistency is not a direct Table audit or proof of cross-replica request placement.",
+    "No Azure CLI/resource/account operations are performed; registry/revision/Function invocation/receipt evidence is separate."
+  ],
+  "overall_status": "FAIL",
+  "started_utc": "2026-11-30T09:27:17.268938+00:00",
+  "verification_scope": "core_api_cleanup_and_http_worker_status",
+  "worker": {
+    "booking_id": "4c125bd7211c4782890ec24ce5fc1c03",
+    "date": "2026-12-01",
+    "elapsed_s": 180.212,
+    "event_receipt_id": null,
+    "notification_status": "PENDING",
+    "proof_limit": "Booking API exposes status, not event/receipt IDs. Correlate actual Function invocation and Table receipt separately; SIMULATED means no email.",
+    "receipt_lookup_reference": {
+      "booking_id": "4c125bd7211c4782890ec24ce5fc1c03",
+      "date_partition": "date:2026-12-01"
+    },
+    "requested": true,
+    "status": "TIMEOUT"
+  }
+}

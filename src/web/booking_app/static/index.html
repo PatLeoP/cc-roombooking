@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#193b66">
+  <title>Room — Campus booking</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#room-results">Skip to rooms</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="/" aria-label="Room home">room<span class="wordmark-dot">.</span></a>
+      <nav aria-label="Main navigation"><a href="#room-results">Find a room</a><a href="#my-bookings">My bookings</a></nav>
+      <div class="account-actions"><span id="account-name" hidden></span><button id="sign-in-button" class="button button-small" type="button">Sign in</button><button id="sign-out-button" class="button button-small button-outline" type="button" hidden>Sign out</button></div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="intro" aria-labelledby="page-heading">
+      <div><p class="eyebrow">CAMPUS ROOM BOOKING</p><h1 id="page-heading">Make space for<br>your next idea.</h1><p class="intro-copy">A quiet seat or a room for your group.<br class="desktop-break"> Find a space that fits, then make it yours for an hour.</p></div>
+      <aside class="project-note"><span class="note-marker" aria-hidden="true"></span><div><strong>A fictional campus. A working booking app.</strong><p>All rooms are project data. No school account or real campus reservation is involved.</p></div></aside>
+    </section>
+
+    <div id="global-message" class="message" role="status" aria-live="polite" hidden></div>
+    <div class="discovery-layout">
+      <aside class="search-panel" aria-labelledby="search-heading">
+        <div class="panel-heading"><p class="eyebrow">YOUR PLANS</p><h2 id="search-heading">Find your space</h2></div>
+        <form id="search-form">
+          <label for="search-date">Date</label><input id="search-date" name="date" type="date" required>
+          <label for="search-slot">Time slot <span class="field-hint">Europe/Madrid</span></label><select id="search-slot" name="slot" required><option value="">Loading times…</option></select>
+          <label for="search-party">How many people?</label><input id="search-party" name="party_size" type="number" min="1" max="100" step="1" value="1" inputmode="numeric" required><p class="field-help">Library bookings reserve this many seats.</p>
+          <label for="search-mode">Type of space</label><select id="search-mode" name="booking_mode"><option value="">All spaces</option><option value="shared_seats">Library · shared seats</option><option value="exclusive_room">Group room · exclusive</option></select>
+          <label class="checkbox-label" for="search-available"><input id="search-available" name="available_only" type="checkbox"><span>Only show available spaces</span></label>
+          <button id="search-submit" class="button button-full" type="submit">Find rooms <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="policy-note">One-hour reservations.<br>Cancel anytime before the slot starts.</p>
+      </aside>
+
+      <section id="room-results" class="results-panel" tabindex="-1" aria-labelledby="results-heading">
+        <div class="results-toolbar"><div><p id="search-summary" class="eyebrow">SPACES FOR YOUR PLANS</p><h2 id="results-heading">Explore the rooms</h2></div><div class="sort-control"><label for="search-sort">Sort by</label><select id="search-sort" name="sort" form="search-form"><option value="availability">Availability first</option><option value="capacity_asc">Capacity: low to high</option><option value="capacity_desc">Capacity: high to low</option></select></div></div>
+        <p id="results-status" class="results-status" role="status" aria-live="polite">Loading the room catalog…</p>
+        <div id="rooms-list" class="rooms-list" aria-busy="true"></div>
+        <div id="results-empty" class="empty-state" hidden><p class="empty-symbol" aria-hidden="true">—</p><h3>No spaces match these plans.</h3><p>Try a different time, a smaller group, or include unavailable rooms.</p><button id="clear-filters" class="button button-outline" type="button">Show all room types</button></div>
+        <div id="results-error" class="empty-state error-state" role="alert" hidden><h3>We couldn’t load the rooms.</h3><p id="results-error-detail"></p><button id="retry-search" class="button button-outline" type="button">Try again</button></div>
+        <p class="availability-note">Availability is checked again when you reserve. A group room is always yours exclusively.</p>
+      </section>
+    </div>
+
+    <section id="my-bookings" class="bookings-section" aria-labelledby="bookings-heading">
+      <div class="bookings-heading"><div><p class="eyebrow">KEEP TRACK</p><h2 id="bookings-heading">My bookings</h2></div><p id="bookings-date">For your selected date</p></div>
+      <div id="bookings-status" role="status" aria-live="polite"><p>Sign in to see and manage your reservations.</p></div><div id="bookings-list" class="bookings-list"></div>
+    </section>
+    <footer class="site-footer"><span class="footer-wordmark">room.</span><p>Cloud Computing project · Fictional rooms · Europe/Madrid</p><a href="/docs">API documentation</a></footer>
+  </main>
+
+  <dialog id="auth-dialog" aria-labelledby="auth-heading">
+    <div class="dialog-header"><p class="eyebrow">YOUR CAMPUS SPACE</p><button class="icon-button" type="button" data-close="auth-dialog" aria-label="Close sign in">×</button></div>
+    <h2 id="auth-heading">Welcome back.</h2><p class="dialog-intro">Use a project account to reserve and manage rooms.</p>
+    <div class="auth-tabs" role="group" aria-label="Account action"><button type="button" id="auth-sign-in-tab" class="auth-tab active" aria-pressed="true">Sign in</button><button type="button" id="auth-register-tab" class="auth-tab" aria-pressed="false">Create an account</button></div>
+    <form id="auth-form">
+      <div id="auth-name-field" hidden><label for="auth-name">Your name</label><input id="auth-name" name="name" type="text" maxlength="80" autocomplete="name"></div>
+      <label for="auth-email">Email</label><input id="auth-email" name="email" type="email" maxlength="254" autocomplete="username" required>
+      <label for="auth-password">Password</label><input id="auth-password" name="password" type="password" maxlength="128" autocomplete="current-password" required><p id="password-help" class="field-help" hidden>Choose a password with 12–128 characters.</p>
+      <p id="auth-error" class="form-error" role="alert" hidden></p><button id="auth-submit" class="button button-full" type="submit">Sign in</button>
+    </form><p class="dialog-footnote">Project accounts are separate from your school identity. Use fictional details and a unique password.</p>
+  </dialog>
+
+  <dialog id="booking-dialog" aria-labelledby="booking-heading">
+    <div class="dialog-header"><p class="eyebrow">A SPACE FOR YOUR PLANS</p><button class="icon-button" type="button" data-close="booking-dialog" aria-label="Close reservation">×</button></div>
+    <h2 id="booking-heading">Reserve this space</h2><p id="booking-room-name" class="dialog-room-name"></p><p id="booking-details" class="booking-details"></p><p id="booking-mode-note" class="field-help"></p>
+    <form id="booking-form"><label for="booking-purpose">What are you working on?</label><textarea id="booking-purpose" name="purpose" minlength="1" maxlength="200" rows="3" required>Study</textarea><p class="field-help">Only you can see your booking purpose.</p><p id="booking-error" class="form-error" role="alert" hidden></p><button id="booking-submit" class="button button-full" type="submit">Confirm reservation</button></form><p class="dialog-footnote">You can cancel before the slot starts. This reserves a fictional project room.</p>
+  </dialog>
+
+  <dialog id="confirmation-dialog" aria-labelledby="confirmation-heading"><div class="dialog-header"><p class="eyebrow">YOU’RE BOOKED</p><button class="icon-button" type="button" data-close="confirmation-dialog" aria-label="Close confirmation">×</button></div><div class="confirmation-mark" aria-hidden="true">✓</div><h2 id="confirmation-heading">Your space is ready.</h2><p id="confirmation-details"></p><p class="field-help">Your reservation is saved. Background confirmation status appears in My bookings.</p><button id="view-bookings" class="button button-full" type="button">View my bookings</button></dialog>
+  <noscript><div class="noscript-message">Enable JavaScript to search and reserve rooms. The <a href="/docs">API documentation</a> is also available.</div></noscript>
+</body>
+</html>

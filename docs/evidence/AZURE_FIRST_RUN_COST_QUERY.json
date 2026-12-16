@@ -1,0 +1,30 @@
+{
+  "queried_utc": "2026-11-30T10:00:32.736677+00:00",
+  "scope": "Approved project resource group, demo day",
+  "exit_code": 1,
+  "query": {
+    "type": "Usage",
+    "timeframe": "Custom",
+    "timePeriod": {
+      "from": "2026-11-30T00:00:00+00:00",
+      "to": "2026-12-01T00:00:00+00:00"
+    },
+    "dataset": {
+      "granularity": "Daily",
+      "aggregation": {
+        "totalCost": {
+          "name": "PreTaxCost",
+          "function": "Sum"
+        }
+      },
+      "grouping": [
+        {
+          "type": "Dimension",
+          "name": "ServiceName"
+        }
+      ]
+    }
+  },
+  "result": "Cost Management API returned429TooManyRequests; no actual-spend figure retrieved.",
+  "interpretation": "Cost Management usage may lag. Empty rows do not establish zero spend; estimates remain separate."
+}

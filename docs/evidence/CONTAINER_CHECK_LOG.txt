@@ -1,0 +1,23 @@
+{
+  "observed_utc": "2026-11-30T00:34:34.173752+00:00",
+  "image_id": "sha256:a9e7ec9da0f944b11f99854cc5bba1bd50d97e36b44e1cd93133460900146cc3",
+  "architecture": "arm64",
+  "runtime": "Python 3.12.16",
+  "uid": "10001",
+  "health_ready": {
+    "status": "ready",
+    "storage": "sqlite"
+  },
+  "health_live": {
+    "status": "alive"
+  },
+  "recreated_health": {
+    "status": "ready",
+    "storage": "sqlite"
+  },
+  "mounted_volume_recreation": "PASS: session and both booking modes persisted",
+  "persisted_bookings": 2,
+  "cancellation_after_recreation": "PASS",
+  "invalid_production_container": "PASS: failed before serving",
+  "temporary_container_volume_cleanup": "PASS"
+}

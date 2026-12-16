@@ -1,0 +1,6 @@
+{
+  "resource_key": "web-table-role",
+  "manifest_status": "PLANNED",
+  "exit_code": 1,
+  "sanitized_error": "ERROR: Not Found({\"error\":{\"code\":\"RoleAssignmentNotFound\",\"message\":\"The role assignment '326cd42c-4116-532e-8c4d-c0bc5d0aca23' is not found.\"}})\n"
+}

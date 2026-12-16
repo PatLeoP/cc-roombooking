@@ -1,0 +1,18 @@
+{
+  "observed_utc": "2026-11-30T09:13:01Z",
+  "stage": "environment",
+  "azure_cli_version": "2.90.0",
+  "installed_extensions": [],
+  "error_code": "ExpressAzureMonitorLogDestNotSupported",
+  "error_summary": "The environment create request selected Express, which rejects Azure Monitor destination.",
+  "exact_owned_environment_get": "ResourceNotFound",
+  "exact_owned_failed_activity_query": [],
+  "compatibility_fix": "Explicit ARM2026-07-01 environmentMode WorkloadProfiles with only Consumption workload profile, Azure Monitor destination and owned readiness guard; same manifest identity retained.",
+  "source": "https://learn.microsoft.com/en-us/azure/templates/microsoft.app/2026-07-01/managedenvironments",
+  "focused_tests": {
+    "passed": 103,
+    "seconds": 1.82
+  },
+  "scope_limit": "No environment, public app or Function trigger was observed at this checkpoint.",
+  "later_result": "Explicit environment succeeded; see AZURE_ENVIRONMENT_OBSERVATION.json. Initial web CLI500 committed a ready owned revision; recovery reconciliation follows."
+}

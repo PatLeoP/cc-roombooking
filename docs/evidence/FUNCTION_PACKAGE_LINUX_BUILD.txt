@@ -1,0 +1,175 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 309B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.8s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/4] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#4 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 3.76kB done
+#5 DONE 0.0s
+
+#6 [2/4] WORKDIR /check
+#6 CACHED
+
+#7 [3/4] COPY functions.zip validate_function_package.py ./
+#7 DONE 0.0s
+
+#8 [4/4] RUN python -m zipfile -e functions.zip package && pip install --no-cache-dir -r package/requirements.txt && pip check
+#8 1.525 Ignoring azure-functions: markers 'python_version >= "3.13"' don't match your environment
+#8 1.829 Collecting azure-functions==1.26.0 (from -r package/requirements.txt (line 2))
+#8 2.099   Downloading azure_functions-1.26.0-py3-none-any.whl.metadata (6.7 kB)
+#8 2.224 Collecting azure-storage-queue==12.18.1 (from -r package/requirements.txt (line 4))
+#8 2.234   Downloading azure_storage_queue-12.18.1-py3-none-any.whl.metadata (39 kB)
+#8 2.415 Collecting azure-data-tables==12.7.0 (from -r package/requirements.txt (line 5))
+#8 2.426   Downloading azure_data_tables-12.7.0-py3-none-any.whl.metadata (38 kB)
+#8 2.529 Collecting azure-identity==1.27.0 (from -r package/requirements.txt (line 6))
+#8 2.538   Downloading azure_identity-1.27.0-py3-none-any.whl.metadata (96 kB)
+#8 2.740 Collecting pydantic==2.14.4 (from -r package/requirements.txt (line 7))
+#8 2.747   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+#8 966.8 
+#8 966.8 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#8 966.8 [notice] To update, run: pip install --upgrade pip
+#8 966.8 ERROR: Exception:
+#8 966.8 Traceback (most recent call last):
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_vendor/urllib3/response.py", line 438, in _error_catcher
+#8 966.8     yield
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_vendor/urllib3/response.py", line 561, in read
+#8 966.8     data = self._fp_read(amt) if not fp_closed else b""
+#8 966.8            ^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_vendor/urllib3/response.py", line 527, in _fp_read
+#8 966.8     return self._fp.read(amt) if amt is not None else self._fp.read()
+#8 966.8            ^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/http/client.py", line 494, in read
+#8 966.8     s = self.fp.read(amt)
+#8 966.8         ^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/socket.py", line 720, in readinto
+#8 966.8     return self._sock.recv_into(b)
+#8 966.8            ^^^^^^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/ssl.py", line 1264, in recv_into
+#8 966.8     return self.read(nbytes, buffer)
+#8 966.8            ^^^^^^^^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/ssl.py", line 1116, in read
+#8 966.8     return self._sslobj.read(len, buffer)
+#8 966.8            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+#8 966.8 TimeoutError: The read operation timed out
+#8 966.8 
+#8 966.8 During handling of the above exception, another exception occurred:
+#8 966.8 
+#8 966.8 Traceback (most recent call last):
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/cli/base_command.py", line 106, in _run_wrapper
+#8 966.8     status = _inner_run()
+#8 966.8              ^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/cli/base_command.py", line 97, in _inner_run
+#8 966.8     return self.run(options, args)
+#8 966.8            ^^^^^^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/cli/req_command.py", line 67, in wrapper
+#8 966.8     return func(self, options, args)
+#8 966.8            ^^^^^^^^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/commands/install.py", line 386, in run
+#8 966.8     requirement_set = resolver.resolve(
+#8 966.8                       ^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/resolution/resolvelib/resolver.py", line 95, in resolve
+#8 966.8     result = self._result = resolver.resolve(
+#8 966.8                             ^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_vendor/resolvelib/resolvers.py", line 546, in resolve
+#8 966.8     state = resolution.resolve(requirements, max_rounds=max_rounds)
+#8 966.8             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_vendor/resolvelib/resolvers.py", line 397, in resolve
+#8 966.8     self._add_to_criteria(self.state.criteria, r, parent=None)
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_vendor/resolvelib/resolvers.py", line 173, in _add_to_criteria
+#8 966.8     if not criterion.candidates:
+#8 966.8            ^^^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_vendor/resolvelib/structs.py", line 156, in __bool__
+#8 966.8     return bool(self._sequence)
+#8 966.8            ^^^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/resolution/resolvelib/found_candidates.py", line 174, in __bool__
+#8 966.8     return any(self)
+#8 966.8            ^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/resolution/resolvelib/found_candidates.py", line 162, in <genexpr>
+#8 966.8     return (c for c in iterator if id(c) not in self._incompatible_ids)
+#8 966.8                        ^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/resolution/resolvelib/found_candidates.py", line 53, in _iter_built
+#8 966.8     candidate = func()
+#8 966.8                 ^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/resolution/resolvelib/factory.py", line 187, in _make_candidate_from_link
+#8 966.8     base: Optional[BaseCandidate] = self._make_base_candidate_from_link(
+#8 966.8                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/resolution/resolvelib/factory.py", line 233, in _make_base_candidate_from_link
+#8 966.8     self._link_candidate_cache[link] = LinkCandidate(
+#8 966.8                                        ^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/resolution/resolvelib/candidates.py", line 304, in __init__
+#8 966.8     super().__init__(
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/resolution/resolvelib/candidates.py", line 159, in __init__
+#8 966.8     self.dist = self._prepare()
+#8 966.8                 ^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/resolution/resolvelib/candidates.py", line 236, in _prepare
+#8 966.8     dist = self._prepare_distribution()
+#8 966.8            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/resolution/resolvelib/candidates.py", line 315, in _prepare_distribution
+#8 966.8     return preparer.prepare_linked_requirement(self._ireq, parallel_builds=True)
+#8 966.8            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/operations/prepare.py", line 521, in prepare_linked_requirement
+#8 966.8     metadata_dist = self._fetch_metadata_only(req)
+#8 966.8                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/operations/prepare.py", line 373, in _fetch_metadata_only
+#8 966.8     return self._fetch_metadata_using_link_data_attr(
+#8 966.8            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/operations/prepare.py", line 393, in _fetch_metadata_using_link_data_attr
+#8 966.8     metadata_file = get_http_url(
+#8 966.8                     ^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/operations/prepare.py", line 111, in get_http_url
+#8 966.8     from_path, content_type = download(link, temp_dir.path)
+#8 966.8                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/network/download.py", line 148, in __call__
+#8 966.8     for chunk in chunks:
+#8 966.8                  ^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_internal/network/utils.py", line 65, in response_chunks
+#8 966.8     for chunk in response.raw.stream(
+#8 966.8                  ^^^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_vendor/urllib3/response.py", line 622, in stream
+#8 966.8     data = self.read(amt=amt, decode_content=decode_content)
+#8 966.8            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_vendor/urllib3/response.py", line 560, in read
+#8 966.8     with self._error_catcher():
+#8 966.8          ^^^^^^^^^^^^^^^^^^^^^
+#8 966.8   File "/usr/local/lib/python3.12/contextlib.py", line 158, in __exit__
+#8 966.8     self.gen.throw(value)
+#8 966.8   File "/usr/local/lib/python3.12/site-packages/pip/_vendor/urllib3/response.py", line 443, in _error_catcher
+#8 966.8     raise ReadTimeoutError(self._pool, None, "Read timed out.")
+#8 966.8 pip._vendor.urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+#8 ERROR: process "/bin/sh -c python -m zipfile -e functions.zip package && pip install --no-cache-dir -r package/requirements.txt && pip check" did not complete successfully: exit code: 2
+------
+ > [4/4] RUN python -m zipfile -e functions.zip package && pip install --no-cache-dir -r package/requirements.txt && pip check:
+966.8     data = self.read(amt=amt, decode_content=decode_content)
+966.8            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+966.8   File "/usr/local/lib/python3.12/site-packages/pip/_vendor/urllib3/response.py", line 560, in read
+966.8     with self._error_catcher():
+966.8          ^^^^^^^^^^^^^^^^^^^^^
+966.8   File "/usr/local/lib/python3.12/contextlib.py", line 158, in __exit__
+966.8     self.gen.throw(value)
+966.8   File "/usr/local/lib/python3.12/site-packages/pip/_vendor/urllib3/response.py", line 443, in _error_catcher
+966.8     raise ReadTimeoutError(self._pool, None, "Read timed out.")
+966.8 pip._vendor.urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+------
+Dockerfile:4
+--------------------
+   2 |     WORKDIR /check
+   3 |     COPY functions.zip validate_function_package.py ./
+   4 | >>> RUN python -m zipfile -e functions.zip package && pip install --no-cache-dir -r package/requirements.txt && pip check
+   5 |     CMD ["python", "validate_function_package.py", "functions.zip"]
+   6 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c python -m zipfile -e functions.zip package && pip install --no-cache-dir -r package/requirements.txt && pip check" did not complete successfully: exit code: 2
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/qpt15waypljijgu2q1ty33r0m

@@ -1,0 +1,16 @@
+{
+  "subscription_id": "",
+  "subscription_offer": "Azure for Students",
+  "image_build": "local",
+  "region": "",
+  "permitted_regions": [],
+  "resource_group": "",
+  "resource_group_mode": "new",
+  "resource_prefix": "",
+  "project_tag": "",
+  "monthly_budget_amount": 0,
+  "budget_currency": "",
+  "alert_email": "",
+  "authorized_spend_limit": 0,
+  "authorization_confirmed": false
+}

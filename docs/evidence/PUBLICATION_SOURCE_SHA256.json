@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-11-30T12:07:51.747255+00:00",
+  "application_source_sha256": "1ca2bd73056dbd5d3879d921fa8db7f9c7560bad9461c340494ae395485d0be0",
+  "application_source_unchanged_from_verified_release": true,
+  "post_recording_operator_changes": [
+    {
+      "path": "scripts/record_cloud_journey.js",
+      "release_sha256": "9d965553ed0d8379379dc4d991a7532150e393ef8b7f544646e052ebdcd9bfde",
+      "publication_sha256": "440b8924bbb390026cf01f206dcf347a7e945022cde632f7195f83ae8aa58f7d"
+    }
+  ],
+  "change_explanation": "Among the original48 release inputs, only the documented recording-operator error-path redaction changed. A separate local handoff packager, boundary tests and public guide were subsequently added; report setup now explicitly creates .cache for a fresh extraction. Application source and the actual Azure release identity are unchanged. No new cloud revision is claimed.",
+  "tests_at_release": {
+    "python312": 379,
+    "python314": 379
+  },
+  "packaging_recorded_utc": "2026-11-30T14:13:14.100891+00:00",
+  "additional_handoff_files": [
+    {
+      "path": "scripts/package_submission.py",
+      "sha256": "ce5ab98c390bbee25d5f24e0dcf35e588d64ef2cb46c9a3c2f544a6639dd5d38"
+    },
+    {
+      "path": "tests/test_submission_package.py",
+      "sha256": "69ed0e6302d161b313eea51d6ea116ab670609bba7f9edcefbf78fd896f15ce7"
+    },
+    {
+      "path": "docs/SUBMISSION_BUNDLE.md",
+      "sha256": "b9fb0cace0310795d176057a5e4467af2839b5f13e2098f3b14aad6646942031"
+    }
+  ]
+}

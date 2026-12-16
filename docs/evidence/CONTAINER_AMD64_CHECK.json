@@ -1,0 +1,24 @@
+{
+  "observed_utc": "2026-11-30T03:29:10.098093+00:00",
+  "image_id": "sha256:3e6bfaf64e8c7bbfcc22469b10f3039a0283cd13d58381a749bc13220b929eb7",
+  "architecture": "amd64",
+  "runtime": "Python 3.12.16",
+  "uid": "10001",
+  "image_tag": "campus-booking:azure-amd64",
+  "health_ready": {
+    "status": "ready",
+    "storage": "sqlite"
+  },
+  "health_live": {
+    "status": "alive"
+  },
+  "recreated_health": {
+    "status": "ready",
+    "storage": "sqlite"
+  },
+  "mounted_volume_recreation": "PASS: session and both booking modes persisted",
+  "persisted_bookings": 2,
+  "cancellation_after_recreation": "PASS",
+  "invalid_production_container": "PASS: failed before serving",
+  "temporary_container_volume_cleanup": "PASS"
+}

@@ -1,0 +1,11 @@
+{
+  "local_endpoint_kind": "unix",
+  "built_platform": "linux/amd64",
+  "image_id": "sha256:61cfe5e09dbeb8dc28456a8a88e60b203cbf790823c8c8adca0c66335d396448",
+  "actual_local_build_in_isolated_configuration": "PASS",
+  "temporary_configuration_cleanup": "PASS",
+  "azure_command_executed": false,
+  "registry_token_requested": false,
+  "image_pushed": false,
+  "limit": "Stub gate stops before any Azure SDK/CLI authentication or push; those remain unverified."
+}

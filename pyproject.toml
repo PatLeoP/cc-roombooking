@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.26,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "campus-room-booking"
+version = "0.1.0"
+description = "School room booking API with shared library seats and exclusive group rooms"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "uvicorn[standard]>=0.30,<1",
+  "pydantic>=2.9,<3",
+]
+
+[project.optional-dependencies]
+azure = ["azure-data-tables>=12.5,<13", "azure-identity>=1.17,<2"]
+functions = ["azure-storage-queue==12.18.1", "azure-functions==1.26.0; python_version < '3.13'", "azure-functions==2.4.0; python_version >= '3.13'"]
+dev = ["pytest>=8,<10", "httpx>=0.27,<1"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/web/booking_app"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+

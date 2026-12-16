@@ -1,0 +1,7 @@
+{
+  "journal": ".deployment_state.json.providers.json",
+  "status": "REQUIRED_PROVIDERS_REGISTERED",
+  "originally_missing_count": 7,
+  "scope": "user-supplied Students subscription; identifiers retained privately",
+  "automatic_unregister": false
+}

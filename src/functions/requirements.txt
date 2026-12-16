@@ -1,0 +1,7 @@
+# Deployment staging copies booking_app beside function_app.py; no sibling-path dependency.
+azure-functions==1.26.0; python_version < "3.13"
+azure-functions==2.4.0; python_version >= "3.13"
+azure-storage-queue==12.18.1
+azure-data-tables==12.7.0
+azure-identity==1.27.0
+pydantic==2.14.4

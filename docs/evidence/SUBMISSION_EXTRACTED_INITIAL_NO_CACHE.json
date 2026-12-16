@@ -1,0 +1,13 @@
+{
+  "status": "FAIL",
+  "python": "Python 3.12.16",
+  "application_import_from_extraction": true,
+  "application_source_sha256": "1ca2bd73056dbd5d3879d921fa8db7f9c7560bad9461c340494ae395485d0be0",
+  "dependencies": "Reused existing locked3.12 environment; source/tests/config executed from fresh temporary archive extraction. No dependency install, human fresh-clone or live-cloud claim.",
+  "exit_code": 1,
+  "test_log": "SUBMISSION_EXTRACTED_INITIAL_NO_CACHE.txt",
+  "archive_sha256_tested": "6f5dc5104addb64d7a4dac74e74843ee57afbf38e7e5af7d55a72ab17d4509ed",
+  "limits": "Digest identifies the candidate tested before final documentation/test-log inclusion; final ZIP has its own external dist check report.",
+  "actual_result": "164 passed,239 setup errors,1 warning in5.26s",
+  "failure_cause": "Missing .cache parent for nested pytest --basetemp. README setup corrected; this failed run is retained separately."
+}

@@ -1,0 +1,2562 @@
+{
+  "azure_changes": false,
+  "deployment_id": "88d766a5-eb2b-4de5-88d8-6a6d8600ec36",
+  "exact_owned_workspace_and_insights_verified": true,
+  "limits": [
+    "Timer dispatch counts do not identify which individual event was published.",
+    "Join notification event IDs to the separately observed managed outbox/receipt rows before claiming the complete path.",
+    "Missing telemetry can reflect indexing, sampling, ingestion delay, access or configuration; it is not a fabricated pass.",
+    "Known source simulation logs and operation correlation are observations, not email delivery or overall project acceptance."
+  ],
+  "observations": [
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "19e2b7e6-e93d-4902-a59f-409960d72f7a",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 0, 'retry': 0, 'failed': 0, 'skipped': 58}",
+      "operation_id": "648bbe828c30966870adbaa5ec42bcb1",
+      "success": null,
+      "time_utc": "2026-11-30T11:44:01.182150Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "19e2b7e6-e93d-4902-a59f-409960d72f7a",
+      "kind": "request",
+      "operation_id": "648bbe828c30966870adbaa5ec42bcb1",
+      "success": true,
+      "time_utc": "2026-11-30T11:44:00.002358Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "fc9ef6a6-2a2f-4cf1-a375-7b330cfb68bf",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 0, 'retry': 0, 'failed': 0, 'skipped': 58}",
+      "operation_id": "c38416eb0d83a1bbc0640c555e9a5879",
+      "success": null,
+      "time_utc": "2026-11-30T11:43:01.181360Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "fc9ef6a6-2a2f-4cf1-a375-7b330cfb68bf",
+      "kind": "request",
+      "operation_id": "c38416eb0d83a1bbc0640c555e9a5879",
+      "success": true,
+      "time_utc": "2026-11-30T11:43:00.002857Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "750e8c37-9401-40d4-a122-915b40aacac8",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 0, 'retry': 0, 'failed': 0, 'skipped': 58}",
+      "operation_id": "0cef598b71810009d9f18e002b2f9093",
+      "success": null,
+      "time_utc": "2026-11-30T11:42:01.205554Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "750e8c37-9401-40d4-a122-915b40aacac8",
+      "kind": "request",
+      "operation_id": "0cef598b71810009d9f18e002b2f9093",
+      "success": true,
+      "time_utc": "2026-11-30T11:42:00.001776Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "7ae3c755-b51a-454f-a37e-933ed5087bbb",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 0, 'retry': 0, 'failed': 0, 'skipped': 58}",
+      "operation_id": "a41a39afa224e3d210ba2930088df024",
+      "success": null,
+      "time_utc": "2026-11-30T11:41:01.187953Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "7ae3c755-b51a-454f-a37e-933ed5087bbb",
+      "kind": "request",
+      "operation_id": "a41a39afa224e3d210ba2930088df024",
+      "success": true,
+      "time_utc": "2026-11-30T11:40:59.997554Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "ad905f2c-7256-45ff-bef5-d5cefb0f9b50",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 0, 'retry': 0, 'failed': 0, 'skipped': 58}",
+      "operation_id": "2a28bfdd610a1111a110a7808d929025",
+      "success": null,
+      "time_utc": "2026-11-30T11:40:01.194863Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "ad905f2c-7256-45ff-bef5-d5cefb0f9b50",
+      "kind": "request",
+      "operation_id": "2a28bfdd610a1111a110a7808d929025",
+      "success": true,
+      "time_utc": "2026-11-30T11:40:00.000589Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "49b04c06-fe46-49f6-b354-2bf1d717bcc9",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 0, 'retry': 0, 'failed': 0, 'skipped': 58}",
+      "operation_id": "1e8d56b42ba36e500e8179860460212b",
+      "success": null,
+      "time_utc": "2026-11-30T11:39:01.176036Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "49b04c06-fe46-49f6-b354-2bf1d717bcc9",
+      "kind": "request",
+      "operation_id": "1e8d56b42ba36e500e8179860460212b",
+      "success": true,
+      "time_utc": "2026-11-30T11:39:00.001769Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "daa62af6-a51c-491d-882d-ad5d2b7c4b19",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 0, 'retry': 0, 'failed': 0, 'skipped': 58}",
+      "operation_id": "ace480d73c1e0ad85a82c42c423118a7",
+      "success": null,
+      "time_utc": "2026-11-30T11:38:01.001557Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "daa62af6-a51c-491d-882d-ad5d2b7c4b19",
+      "kind": "request",
+      "operation_id": "ace480d73c1e0ad85a82c42c423118a7",
+      "success": true,
+      "time_utc": "2026-11-30T11:37:59.997994Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "c84ddd58-c3d7-4883-abac-23b0acd478d4",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 0, 'retry': 0, 'failed': 0, 'skipped': 58}",
+      "operation_id": "469884fd9e80f0f7f63682f4b1c49f08",
+      "success": null,
+      "time_utc": "2026-11-30T11:37:01.277617Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "c84ddd58-c3d7-4883-abac-23b0acd478d4",
+      "kind": "request",
+      "operation_id": "469884fd9e80f0f7f63682f4b1c49f08",
+      "success": true,
+      "time_utc": "2026-11-30T11:37:00.001811Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "d6497929-548a-4fe3-a80a-bbe8c109056c",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 0, 'retry': 0, 'failed': 0, 'skipped': 58}",
+      "operation_id": "1d432fd3c94bdd3367c856a3cd226b74",
+      "success": null,
+      "time_utc": "2026-11-30T11:36:01.099500Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "d6497929-548a-4fe3-a80a-bbe8c109056c",
+      "kind": "request",
+      "operation_id": "1d432fd3c94bdd3367c856a3cd226b74",
+      "success": true,
+      "time_utc": "2026-11-30T11:36:00.002788Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "cedb8e67-f248-4d90-a7ea-a68b848fe271",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 0, 'retry': 0, 'failed': 0, 'skipped': 58}",
+      "operation_id": "5e4d8d6768d23ce826b2c38ecc4f22cd",
+      "success": null,
+      "time_utc": "2026-11-30T11:35:01.096939Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "cedb8e67-f248-4d90-a7ea-a68b848fe271",
+      "kind": "request",
+      "operation_id": "5e4d8d6768d23ce826b2c38ecc4f22cd",
+      "success": true,
+      "time_utc": "2026-11-30T11:34:59.997330Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "4045b57f-6a14-4cbb-ab78-7fa6c573acf9",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 0, 'retry': 0, 'failed': 0, 'skipped': 58}",
+      "operation_id": "9cf5c0f3a2773f62cd9a0903dcbee357",
+      "success": null,
+      "time_utc": "2026-11-30T11:34:01.074061Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "4045b57f-6a14-4cbb-ab78-7fa6c573acf9",
+      "kind": "request",
+      "operation_id": "9cf5c0f3a2773f62cd9a0903dcbee357",
+      "success": true,
+      "time_utc": "2026-11-30T11:34:00.001714Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "c8c78b32-563e-45c1-9a6a-0773116c4fcf",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 0, 'retry': 0, 'failed': 0, 'skipped': 58}",
+      "operation_id": "24aa76e5bef7e5dd5ffe62b1a0762a4f",
+      "success": null,
+      "time_utc": "2026-11-30T11:33:01.174681Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "c8c78b32-563e-45c1-9a6a-0773116c4fcf",
+      "kind": "request",
+      "operation_id": "24aa76e5bef7e5dd5ffe62b1a0762a4f",
+      "success": true,
+      "time_utc": "2026-11-30T11:33:00.001863Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "bd0831076055492d97c184113fffd87a",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "ab6b424b-61c2-4a6a-b5d5-a39ff38498cb",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=bd0831076055492d97c184113fffd87a status=SIMULATED channel=simulation",
+      "operation_id": "7e29d144c241f9c9e58d54fe2e62b857",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:32:05.201158Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "5fc9c5fbc7a04c0d9ff519adf8bcade5",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "36187c11-1b04-4403-a54e-27ca23ea117d",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=5fc9c5fbc7a04c0d9ff519adf8bcade5 status=SIMULATED channel=simulation",
+      "operation_id": "bd4366dbd20c68b92a95fc97b23e6ff5",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:32:05.197750Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "ab6b424b-61c2-4a6a-b5d5-a39ff38498cb",
+      "kind": "request",
+      "operation_id": "7e29d144c241f9c9e58d54fe2e62b857",
+      "success": true,
+      "time_utc": "2026-11-30T11:32:04.631048Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "36187c11-1b04-4403-a54e-27ca23ea117d",
+      "kind": "request",
+      "operation_id": "bd4366dbd20c68b92a95fc97b23e6ff5",
+      "success": true,
+      "time_utc": "2026-11-30T11:32:04.622616Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 2,
+        "retry": 0,
+        "skipped": 56
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "58bc4eac-e37f-4b8e-8ef3-047f92c43083",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 2, 'retry': 0, 'failed': 0, 'skipped': 56}",
+      "operation_id": "ead01a0ac27dac4af65e441cb20d93cd",
+      "success": null,
+      "time_utc": "2026-11-30T11:32:01.374031Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "58bc4eac-e37f-4b8e-8ef3-047f92c43083",
+      "kind": "request",
+      "operation_id": "ead01a0ac27dac4af65e441cb20d93cd",
+      "success": true,
+      "time_utc": "2026-11-30T11:32:00.001180Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "0249ef41a70b42189162c3f12474aaa5",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "77dd73e4-833d-4f9f-a3be-40de32ac3511",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=0249ef41a70b42189162c3f12474aaa5 status=SIMULATED channel=simulation",
+      "operation_id": "571929447dffcf9c8eb74160db83a2e0",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:31:05.331582Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "8f15632bbe3a4dfdaf3b0a7a6210a227",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "f428dc64-e947-49eb-aa74-a79f69c26b66",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=8f15632bbe3a4dfdaf3b0a7a6210a227 status=SIMULATED channel=simulation",
+      "operation_id": "68d68df27227c9de4cdc64af208f69b9",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:31:05.317044Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "a220148bfd154e18957d7fe9130bf140",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "464aeca8-cc94-4923-a792-e93d60caa5dc",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=a220148bfd154e18957d7fe9130bf140 status=SIMULATED channel=simulation",
+      "operation_id": "db7ea3a191cc1d095f5b4b7edda6f9c2",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:31:05.312549Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "68b4f2168cb4404989dd975c6f1d6317",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "9b1bedd6-fd54-46a0-8927-e625e4d01fa7",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=68b4f2168cb4404989dd975c6f1d6317 status=SUPPRESSED channel=simulation",
+      "operation_id": "4dd37e984c7a68bc31833e5c565ead79",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:31:05.274275Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "464aeca8-cc94-4923-a792-e93d60caa5dc",
+      "kind": "request",
+      "operation_id": "db7ea3a191cc1d095f5b4b7edda6f9c2",
+      "success": true,
+      "time_utc": "2026-11-30T11:31:04.677906Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "f428dc64-e947-49eb-aa74-a79f69c26b66",
+      "kind": "request",
+      "operation_id": "68d68df27227c9de4cdc64af208f69b9",
+      "success": true,
+      "time_utc": "2026-11-30T11:31:04.677697Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "9b1bedd6-fd54-46a0-8927-e625e4d01fa7",
+      "kind": "request",
+      "operation_id": "4dd37e984c7a68bc31833e5c565ead79",
+      "success": true,
+      "time_utc": "2026-11-30T11:31:04.675112Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "77dd73e4-833d-4f9f-a3be-40de32ac3511",
+      "kind": "request",
+      "operation_id": "571929447dffcf9c8eb74160db83a2e0",
+      "success": true,
+      "time_utc": "2026-11-30T11:31:04.666012Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 4,
+        "retry": 0,
+        "skipped": 52
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "9f81160f-5f21-4b97-a77e-27089571b873",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 4, 'retry': 0, 'failed': 0, 'skipped': 52}",
+      "operation_id": "381fc07bc931a620561b42dd8e5f04ab",
+      "success": null,
+      "time_utc": "2026-11-30T11:31:01.693711Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "9f81160f-5f21-4b97-a77e-27089571b873",
+      "kind": "request",
+      "operation_id": "381fc07bc931a620561b42dd8e5f04ab",
+      "success": true,
+      "time_utc": "2026-11-30T11:31:00.002077Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "f0adfcd5143046f7a155dfe0e7badcc5",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "85e195f6-d38d-43a0-9eb4-788724220fb9",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=f0adfcd5143046f7a155dfe0e7badcc5 status=SIMULATED channel=simulation",
+      "operation_id": "b03fc7ea72ed814b1dd681dcf5e74a92",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:30:06.047547Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "85e195f6-d38d-43a0-9eb4-788724220fb9",
+      "kind": "request",
+      "operation_id": "b03fc7ea72ed814b1dd681dcf5e74a92",
+      "success": true,
+      "time_utc": "2026-11-30T11:30:05.447981Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 1,
+        "retry": 0,
+        "skipped": 51
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "5c434702-b611-470e-866b-c48a818852e6",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 1, 'retry': 0, 'failed': 0, 'skipped': 51}",
+      "operation_id": "1f5c0256ed9020e677119ba19466c6a0",
+      "success": null,
+      "time_utc": "2026-11-30T11:30:01.680914Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "5c434702-b611-470e-866b-c48a818852e6",
+      "kind": "request",
+      "operation_id": "1f5c0256ed9020e677119ba19466c6a0",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:59.997661Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "eaad62aee7e24da197d9254759272dc3",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "72f3f4c0-7a50-4c2a-8e57-0a870da1d9a9",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=eaad62aee7e24da197d9254759272dc3 status=SUPPRESSED channel=simulation",
+      "operation_id": "f906d43199c22f5ae6237d705883029d",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:29:08.825248Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "f797a5026b0d41e1a1ee5558cb8338ac",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "479a7d55-693a-4e11-b74a-4fe67ea2dbbe",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=f797a5026b0d41e1a1ee5558cb8338ac status=SUPPRESSED channel=simulation",
+      "operation_id": "78e3fb02010e2940e7e1765c9c116be1",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:29:08.824265Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "e20c8fa4b6d04ad29baccf6a00958a5d",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "e2869460-aff5-4330-bc4a-c38aaa0e5441",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=e20c8fa4b6d04ad29baccf6a00958a5d status=SIMULATED channel=simulation",
+      "operation_id": "cd16648e5786d925f7c2f9ea466d5b09",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:29:08.821620Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "479a7d55-693a-4e11-b74a-4fe67ea2dbbe",
+      "kind": "request",
+      "operation_id": "78e3fb02010e2940e7e1765c9c116be1",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:08.712897Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "72f3f4c0-7a50-4c2a-8e57-0a870da1d9a9",
+      "kind": "request",
+      "operation_id": "f906d43199c22f5ae6237d705883029d",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:08.712283Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "e2869460-aff5-4330-bc4a-c38aaa0e5441",
+      "kind": "request",
+      "operation_id": "cd16648e5786d925f7c2f9ea466d5b09",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:08.710490Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "bfe3b1a84565454eac6eedb1dc1a07dc",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "f2600f80-ea17-46a4-8d6c-d6271aa2a55b",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=bfe3b1a84565454eac6eedb1dc1a07dc status=SUPPRESSED channel=simulation",
+      "operation_id": "5c9b5f3e4a930c307ef85e196bbb7fa2",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:29:08.698870Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "c0b57d19810c4f4fba8527d8f9d26d43",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "8676d542-c8cd-42ed-9100-307a46b28f0d",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=c0b57d19810c4f4fba8527d8f9d26d43 status=SIMULATED channel=simulation",
+      "operation_id": "c9f654707a408806d31bd1c130bdac8d",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:29:08.696366Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "c9f44ff857034a879102486ef1e24db2",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "451f25e1-1350-4b07-a7a2-f36b887c8513",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=c9f44ff857034a879102486ef1e24db2 status=SUPPRESSED channel=simulation",
+      "operation_id": "42094e051ba98c0f0a4bdc7de95e6937",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:29:08.696366Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "c9d86a5c6126401b9f956e68336e5209",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a9d7d7b1-7d4a-41ff-b914-13519f75dc36",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=c9d86a5c6126401b9f956e68336e5209 status=SUPPRESSED channel=simulation",
+      "operation_id": "54eb9f582f9a37dee90b163a8f2f21e2",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:29:08.693713Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "5da66c773cdd4877bf2307a4c2a03334",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "4f59c927-560e-45b1-9a08-f88ea2651342",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=5da66c773cdd4877bf2307a4c2a03334 status=SUPPRESSED channel=simulation",
+      "operation_id": "6f4c827a0a6695aac4c617d975381b9c",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:29:08.576437Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "451f25e1-1350-4b07-a7a2-f36b887c8513",
+      "kind": "request",
+      "operation_id": "42094e051ba98c0f0a4bdc7de95e6937",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:08.575012Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a9d7d7b1-7d4a-41ff-b914-13519f75dc36",
+      "kind": "request",
+      "operation_id": "54eb9f582f9a37dee90b163a8f2f21e2",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:08.574899Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "8676d542-c8cd-42ed-9100-307a46b28f0d",
+      "kind": "request",
+      "operation_id": "c9f654707a408806d31bd1c130bdac8d",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:08.574739Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "f2600f80-ea17-46a4-8d6c-d6271aa2a55b",
+      "kind": "request",
+      "operation_id": "5c9b5f3e4a930c307ef85e196bbb7fa2",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:08.574390Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "bd2ae6667522469887ffa53cdcf94dd0",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "e0d437c5-13c2-47ff-a360-780cb6d6fe93",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=bd2ae6667522469887ffa53cdcf94dd0 status=SIMULATED channel=simulation",
+      "operation_id": "71c46444ca1cf3ab289377c533e155b6",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:29:08.561421Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "b708c914ca0a45b68b934b3c86dc9dc0",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "848499f4-9317-40cb-964e-ab47672a488c",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=b708c914ca0a45b68b934b3c86dc9dc0 status=SIMULATED channel=simulation",
+      "operation_id": "77668a713d4cf0026afc59a3bc4fdbce",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:29:08.558101Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "6c5ce68a88884f12837d871e97caee2b",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "313263f5-76b2-4c8b-88dd-6a9b9c63b28a",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=6c5ce68a88884f12837d871e97caee2b status=SIMULATED channel=simulation",
+      "operation_id": "d3ec10d71484c92891ec621d65660214",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:29:08.548669Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "e0d437c5-13c2-47ff-a360-780cb6d6fe93",
+      "kind": "request",
+      "operation_id": "71c46444ca1cf3ab289377c533e155b6",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:08.420212Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "848499f4-9317-40cb-964e-ab47672a488c",
+      "kind": "request",
+      "operation_id": "77668a713d4cf0026afc59a3bc4fdbce",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:08.420011Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "313263f5-76b2-4c8b-88dd-6a9b9c63b28a",
+      "kind": "request",
+      "operation_id": "d3ec10d71484c92891ec621d65660214",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:08.419779Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "4f59c927-560e-45b1-9a08-f88ea2651342",
+      "kind": "request",
+      "operation_id": "6f4c827a0a6695aac4c617d975381b9c",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:08.419372Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "576498f1128240b882ce6a2f7606a22d",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "03f99d3d-de57-4b24-b33f-67f14f66d5c0",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=576498f1128240b882ce6a2f7606a22d status=SIMULATED channel=simulation",
+      "operation_id": "0c49d8bcc79add3645f41f5a766d32b2",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:29:08.369577Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "26396fe7780d4c50a0f7a2daac3ba512",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "ab0fc3b3-e6c4-44d9-82d0-18a143620ace",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=26396fe7780d4c50a0f7a2daac3ba512 status=SUPPRESSED channel=simulation",
+      "operation_id": "67fb91ef38e9b5421d5061e69aebdbe3",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:29:08.365071Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "4b1d6a70ca574f3e8d1d185e522cc9c7",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "c6bc130c-540f-46fa-aace-fa7e15d1e908",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=4b1d6a70ca574f3e8d1d185e522cc9c7 status=SIMULATED channel=simulation",
+      "operation_id": "12e66e2066c43b363d26f32d71f23e52",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:29:08.340414Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "277165ff5e3943e88a8b3e4b259eca26",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "419f81ed-dc46-4903-954e-56aefdb47854",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=277165ff5e3943e88a8b3e4b259eca26 status=SIMULATED channel=simulation",
+      "operation_id": "a5a66f5e71ee7ad468eb9da8746f890b",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:29:08.303806Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "03f99d3d-de57-4b24-b33f-67f14f66d5c0",
+      "kind": "request",
+      "operation_id": "0c49d8bcc79add3645f41f5a766d32b2",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:07.363104Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "c6bc130c-540f-46fa-aace-fa7e15d1e908",
+      "kind": "request",
+      "operation_id": "12e66e2066c43b363d26f32d71f23e52",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:07.362826Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "419f81ed-dc46-4903-954e-56aefdb47854",
+      "kind": "request",
+      "operation_id": "a5a66f5e71ee7ad468eb9da8746f890b",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:07.358598Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "ab0fc3b3-e6c4-44d9-82d0-18a143620ace",
+      "kind": "request",
+      "operation_id": "67fb91ef38e9b5421d5061e69aebdbe3",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:07.337060Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 15,
+        "retry": 0,
+        "skipped": 36
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "25fb8a3a-d2f5-436b-9a9b-4d9a5602d986",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 15, 'retry': 0, 'failed': 0, 'skipped': 36}",
+      "operation_id": "e4b5c1c7cd66e3b5257cb78952d67984",
+      "success": null,
+      "time_utc": "2026-11-30T11:29:02.793460Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "25fb8a3a-d2f5-436b-9a9b-4d9a5602d986",
+      "kind": "request",
+      "operation_id": "e4b5c1c7cd66e3b5257cb78952d67984",
+      "success": true,
+      "time_utc": "2026-11-30T11:29:00.003943Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 36
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "470d76ff-0ded-46af-bff8-3aca19393d2e",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 0, 'retry': 0, 'failed': 0, 'skipped': 36}",
+      "operation_id": "ef3d7259c569fcbeb1c62923000cbfd8",
+      "success": null,
+      "time_utc": "2026-11-30T11:28:00.698065Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "470d76ff-0ded-46af-bff8-3aca19393d2e",
+      "kind": "request",
+      "operation_id": "ef3d7259c569fcbeb1c62923000cbfd8",
+      "success": true,
+      "time_utc": "2026-11-30T11:28:00.002595Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "e6c33e8a01e94ed781c9fa9c9c9b1d94",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "34722502-2b69-4920-8b5a-642245e0176f",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=e6c33e8a01e94ed781c9fa9c9c9b1d94 status=SIMULATED channel=simulation",
+      "operation_id": "ffef5a21d929bdab9eb145b2b97d95cd",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.943238Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "fd35c999e5e14d688a1d847eb382c9e4",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "d3f09e3a-2e9b-4c50-bf17-17917100feba",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=fd35c999e5e14d688a1d847eb382c9e4 status=SIMULATED channel=simulation",
+      "operation_id": "7c823656c64b2602ed67749ad93e6aca",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.942834Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "ed1f0b2204c3483989fbf780e697efd0",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a3c55dac-1880-46aa-ba95-4cd97f944f01",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=ed1f0b2204c3483989fbf780e697efd0 status=SUPPRESSED channel=simulation",
+      "operation_id": "703ba925f248468f98a559d115b9bcd8",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.942343Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "fa3574a8524446c9bcf90242953ecd0d",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "cf26c846-0cb1-4739-bb6a-594bfefa9f87",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=fa3574a8524446c9bcf90242953ecd0d status=SUPPRESSED channel=simulation",
+      "operation_id": "56b48b6169086c172a32340cbd6e550b",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.941144Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "d3f09e3a-2e9b-4c50-bf17-17917100feba",
+      "kind": "request",
+      "operation_id": "7c823656c64b2602ed67749ad93e6aca",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.886357Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "cf26c846-0cb1-4739-bb6a-594bfefa9f87",
+      "kind": "request",
+      "operation_id": "56b48b6169086c172a32340cbd6e550b",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.886097Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a3c55dac-1880-46aa-ba95-4cd97f944f01",
+      "kind": "request",
+      "operation_id": "703ba925f248468f98a559d115b9bcd8",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.885894Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "34722502-2b69-4920-8b5a-642245e0176f",
+      "kind": "request",
+      "operation_id": "ffef5a21d929bdab9eb145b2b97d95cd",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.885466Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "e2f8bb50fcf9489b94e9b09c8bc41800",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "5151463d-3eb7-41aa-b929-9d7ab655b891",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=e2f8bb50fcf9489b94e9b09c8bc41800 status=SUPPRESSED channel=simulation",
+      "operation_id": "e3868e4b73a2a91fdcf2899fb50d72ef",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.872918Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "d94dc484e16241f0b81210a81989c3b9",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "1eb3347b-7595-4729-82c0-13462dc534c6",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=d94dc484e16241f0b81210a81989c3b9 status=SUPPRESSED channel=simulation",
+      "operation_id": "4d9364c83dd1a5a35ced3f8049a5dcab",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.872891Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "e2da31c8f7f94310b262e7845c353d55",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "8f32cac9-1924-4046-baa6-7d8d661ad5b5",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=e2da31c8f7f94310b262e7845c353d55 status=SIMULATED channel=simulation",
+      "operation_id": "2a3b8b9a4edc18e873220039aa39d3ec",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.846376Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "d46fa8c1d82c4bbf80237723cf56c526",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "1a1dac83-a9c9-481f-88c8-2663c151c7a3",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=d46fa8c1d82c4bbf80237723cf56c526 status=SIMULATED channel=simulation",
+      "operation_id": "d9b32678e59b1c5d37dd48a849e68655",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.846093Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "5151463d-3eb7-41aa-b929-9d7ab655b891",
+      "kind": "request",
+      "operation_id": "e3868e4b73a2a91fdcf2899fb50d72ef",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.782519Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "8f32cac9-1924-4046-baa6-7d8d661ad5b5",
+      "kind": "request",
+      "operation_id": "2a3b8b9a4edc18e873220039aa39d3ec",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.782338Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "1eb3347b-7595-4729-82c0-13462dc534c6",
+      "kind": "request",
+      "operation_id": "4d9364c83dd1a5a35ced3f8049a5dcab",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.782120Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "1a1dac83-a9c9-481f-88c8-2663c151c7a3",
+      "kind": "request",
+      "operation_id": "d9b32678e59b1c5d37dd48a849e68655",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.781711Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "d3008739ea334765a7a3fbde5e75e0e8",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "348c6610-fdbe-438f-a46e-354d5548dd8a",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=d3008739ea334765a7a3fbde5e75e0e8 status=SUPPRESSED channel=simulation",
+      "operation_id": "350bfa58f14f15f3992fb5ea3fa4abc6",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.777806Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "cb7761421d1a4fd79c8a8d5664e9c560",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "275c8b6e-e7b4-441e-9538-b1ca65a50443",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=cb7761421d1a4fd79c8a8d5664e9c560 status=SUPPRESSED channel=simulation",
+      "operation_id": "7bbdc52f7a662027292c59da3a40b2b6",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.777443Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "ca3630bd3891403e9b8848f98999af23",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "f5ca0dec-1f6c-4064-85e0-46b49b98f994",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=ca3630bd3891403e9b8848f98999af23 status=SUPPRESSED channel=simulation",
+      "operation_id": "69e087b40e60bfa1686c199b09f97b50",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.769472Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "c6431053c0de4636ad612b6275c79e19",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "8f4d6cc7-dd83-4b4a-b827-b060e5f88140",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=c6431053c0de4636ad612b6275c79e19 status=SIMULATED channel=simulation",
+      "operation_id": "502f9e81584d1082bed6984c94ff6ac5",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.768660Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "348c6610-fdbe-438f-a46e-354d5548dd8a",
+      "kind": "request",
+      "operation_id": "350bfa58f14f15f3992fb5ea3fa4abc6",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.718908Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "275c8b6e-e7b4-441e-9538-b1ca65a50443",
+      "kind": "request",
+      "operation_id": "7bbdc52f7a662027292c59da3a40b2b6",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.718705Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "f5ca0dec-1f6c-4064-85e0-46b49b98f994",
+      "kind": "request",
+      "operation_id": "69e087b40e60bfa1686c199b09f97b50",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.718479Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "8f4d6cc7-dd83-4b4a-b827-b060e5f88140",
+      "kind": "request",
+      "operation_id": "502f9e81584d1082bed6984c94ff6ac5",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.718096Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "c575ee07d2d847c59fe26d039bb5c74b",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "6de5e00a-2bc5-4ded-b82f-d7188493dad3",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=c575ee07d2d847c59fe26d039bb5c74b status=SUPPRESSED channel=simulation",
+      "operation_id": "638146235925241fdae84aa61a696835",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.711603Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "b06ae1ef2aa2470d9027c58b097979a4",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "3b45ee49-22b4-40ce-ad01-dd5aaafbde04",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=b06ae1ef2aa2470d9027c58b097979a4 status=SIMULATED channel=simulation",
+      "operation_id": "8493b504310596be8202f2df89e00b60",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.706279Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "b8c24602e95f403f8755996f26d47946",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "951e2bfb-df73-40aa-b4e0-d3a596262d9f",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=b8c24602e95f403f8755996f26d47946 status=SIMULATED channel=simulation",
+      "operation_id": "24e1651087c4b3eaec6518090a711fe1",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.705471Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "b90d4c505a794bd78633d234aeff4684",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "67e63bfe-52ee-4b14-bdf1-9070efbd030d",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=b90d4c505a794bd78633d234aeff4684 status=SUPPRESSED channel=simulation",
+      "operation_id": "4e3b5d77553698db7bae437a97999436",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.705145Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "6de5e00a-2bc5-4ded-b82f-d7188493dad3",
+      "kind": "request",
+      "operation_id": "638146235925241fdae84aa61a696835",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.644883Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "67e63bfe-52ee-4b14-bdf1-9070efbd030d",
+      "kind": "request",
+      "operation_id": "4e3b5d77553698db7bae437a97999436",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.644678Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "951e2bfb-df73-40aa-b4e0-d3a596262d9f",
+      "kind": "request",
+      "operation_id": "24e1651087c4b3eaec6518090a711fe1",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.644486Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "3b45ee49-22b4-40ce-ad01-dd5aaafbde04",
+      "kind": "request",
+      "operation_id": "8493b504310596be8202f2df89e00b60",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.644046Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "a392e31ef5fa43b68747e25dced99c5a",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "7973d6e6-2eeb-4650-8bd5-679f863ea19e",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=a392e31ef5fa43b68747e25dced99c5a status=SIMULATED channel=simulation",
+      "operation_id": "0eaf49763688e6a1dc37e6bd464933ad",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.634178Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "9b4a1febfbbc40a4af115190bbbd91fc",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a58eeeb4-3097-4f61-8dee-d0e4b0edd8c4",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=9b4a1febfbbc40a4af115190bbbd91fc status=SUPPRESSED channel=simulation",
+      "operation_id": "2c6d4ac26e9e260061ea61aacdfe5061",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.633610Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "943f6c1d43f644d59ba11c6a8a98e7bc",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "6be2945c-a49f-4dbd-be4c-5bb2d7ca1025",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=943f6c1d43f644d59ba11c6a8a98e7bc status=SUPPRESSED channel=simulation",
+      "operation_id": "5afbdbbff090c2d4c9641ebd4e86ccb7",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.631908Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "9596e9612fc345be9739c1f95a695ed0",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a2e0eff8-b66b-48fd-8297-a01935e5cc0a",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=9596e9612fc345be9739c1f95a695ed0 status=SUPPRESSED channel=simulation",
+      "operation_id": "f0c4f6251fc3651a825b71acd4d1b08f",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.631042Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "8ae7f74783d24d71a37a5d45d018c33f",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "311852d5-5288-453b-9f16-abf7ccfce82b",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=8ae7f74783d24d71a37a5d45d018c33f status=SUPPRESSED channel=simulation",
+      "operation_id": "64dd8f2c862d8908d6ce1e4b021feccc",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.598508Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "7973d6e6-2eeb-4650-8bd5-679f863ea19e",
+      "kind": "request",
+      "operation_id": "0eaf49763688e6a1dc37e6bd464933ad",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.570373Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a58eeeb4-3097-4f61-8dee-d0e4b0edd8c4",
+      "kind": "request",
+      "operation_id": "2c6d4ac26e9e260061ea61aacdfe5061",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.570192Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a2e0eff8-b66b-48fd-8297-a01935e5cc0a",
+      "kind": "request",
+      "operation_id": "f0c4f6251fc3651a825b71acd4d1b08f",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.569998Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "6be2945c-a49f-4dbd-be4c-5bb2d7ca1025",
+      "kind": "request",
+      "operation_id": "5afbdbbff090c2d4c9641ebd4e86ccb7",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.569496Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "7ecaba4069d94ac89014102ae63acd04",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "30ba3a9b-5363-40b0-a600-9784d513a5a6",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=7ecaba4069d94ac89014102ae63acd04 status=SUPPRESSED channel=simulation",
+      "operation_id": "934673febb18e2a911482fd23714eb33",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.558269Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "853c2316a042422ca560e6142df7ff90",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "ebbc0699-b6fb-4972-9ab5-16699592a362",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=853c2316a042422ca560e6142df7ff90 status=SIMULATED channel=simulation",
+      "operation_id": "5159a033cbd62e8494688d88aad02a3a",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.557893Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "816fe2b291df43459e20f39c2d5b0a56",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a9d11c18-4c6b-4e14-a806-a1d793045b97",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=816fe2b291df43459e20f39c2d5b0a56 status=SUPPRESSED channel=simulation",
+      "operation_id": "fa87809c6763b8de3cf7d1a22c54f504",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.556622Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "311852d5-5288-453b-9f16-abf7ccfce82b",
+      "kind": "request",
+      "operation_id": "64dd8f2c862d8908d6ce1e4b021feccc",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.495210Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "ebbc0699-b6fb-4972-9ab5-16699592a362",
+      "kind": "request",
+      "operation_id": "5159a033cbd62e8494688d88aad02a3a",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.494930Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a9d11c18-4c6b-4e14-a806-a1d793045b97",
+      "kind": "request",
+      "operation_id": "fa87809c6763b8de3cf7d1a22c54f504",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.494684Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "30ba3a9b-5363-40b0-a600-9784d513a5a6",
+      "kind": "request",
+      "operation_id": "934673febb18e2a911482fd23714eb33",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.494153Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "7ad8934fc3344892862595d806b002a0",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "49178077-8e01-4d7a-aff3-e9cfe8ca5ca5",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=7ad8934fc3344892862595d806b002a0 status=SIMULATED channel=simulation",
+      "operation_id": "7b0a7e5b61c70690a04142ee42b5d16a",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.484622Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "7cc00ae1705e498d9292f296ead5f9ca",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "e36fd125-3bae-4910-8aa9-a636e2c24ae8",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=7cc00ae1705e498d9292f296ead5f9ca status=SIMULATED channel=simulation",
+      "operation_id": "91a0ae5a85676f5995b75c7c008d4ccc",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.483967Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "5c802cca9a19477890ebb4e6e1fba328",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "47e75f1c-28cb-4955-b486-2d5f5f7a7777",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=5c802cca9a19477890ebb4e6e1fba328 status=SIMULATED channel=simulation",
+      "operation_id": "bcc4890dcd7552828d107e9575615053",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.481873Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "37cf67754bb8497cab64ef8d1458f188",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "2026f643-af73-4097-be8b-9bbe1a6c65b8",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=37cf67754bb8497cab64ef8d1458f188 status=SIMULATED channel=simulation",
+      "operation_id": "b792ee4f03f2dca156721e17d701661d",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.474051Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "1c86da3705864c47af5785958cc0c2fe",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "6f7dd063-502c-4b22-9a6d-34f492e72616",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=1c86da3705864c47af5785958cc0c2fe status=SIMULATED channel=simulation",
+      "operation_id": "fc6197da7e34d90d8ca2d322013442ae",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.426667Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "e36fd125-3bae-4910-8aa9-a636e2c24ae8",
+      "kind": "request",
+      "operation_id": "91a0ae5a85676f5995b75c7c008d4ccc",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.425153Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "49178077-8e01-4d7a-aff3-e9cfe8ca5ca5",
+      "kind": "request",
+      "operation_id": "7b0a7e5b61c70690a04142ee42b5d16a",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.424953Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "47e75f1c-28cb-4955-b486-2d5f5f7a7777",
+      "kind": "request",
+      "operation_id": "bcc4890dcd7552828d107e9575615053",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.424688Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "2026f643-af73-4097-be8b-9bbe1a6c65b8",
+      "kind": "request",
+      "operation_id": "b792ee4f03f2dca156721e17d701661d",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.424194Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "36dc11bde2244acbbfc3d8db9d0366c1",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "e48b3af7-9816-4896-810c-5675299a253c",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=36dc11bde2244acbbfc3d8db9d0366c1 status=SIMULATED channel=simulation",
+      "operation_id": "07a8e051d1d8c878c998531cc7e1881f",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.413622Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "18501cdfdf91493eb0287cb645d5b5ec",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "da032cde-7b29-428b-8e32-2852f6c92f24",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=18501cdfdf91493eb0287cb645d5b5ec status=SIMULATED channel=simulation",
+      "operation_id": "66e9975d5e40522278c31c2ceeb696b0",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.405726Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "2e8eb3987d9c4902bf470bb47c8c31bc",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "08c002a0-9de8-4938-bd38-efb77e53a8dd",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=2e8eb3987d9c4902bf470bb47c8c31bc status=SIMULATED channel=simulation",
+      "operation_id": "e9fbe7bce25b79e1e716c1725e8bb2dd",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.403209Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "e48b3af7-9816-4896-810c-5675299a253c",
+      "kind": "request",
+      "operation_id": "07a8e051d1d8c878c998531cc7e1881f",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.354427Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "08c002a0-9de8-4938-bd38-efb77e53a8dd",
+      "kind": "request",
+      "operation_id": "e9fbe7bce25b79e1e716c1725e8bb2dd",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.354228Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "6f7dd063-502c-4b22-9a6d-34f492e72616",
+      "kind": "request",
+      "operation_id": "fc6197da7e34d90d8ca2d322013442ae",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.353981Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "da032cde-7b29-428b-8e32-2852f6c92f24",
+      "kind": "request",
+      "operation_id": "66e9975d5e40522278c31c2ceeb696b0",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:15.353557Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "041f127eaed841a88a03a235a468dfca",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "ad3a74e1-ac73-41b7-9970-7aba0aeeaf54",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=041f127eaed841a88a03a235a468dfca status=SUPPRESSED channel=simulation",
+      "operation_id": "8a8abfbffbfd02b5a87fddf79538a2ea",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.301644Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "0ff93bb227664f9f8b433843e7bc526c",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a8b2ff10-468b-40e1-b5fa-180511463e5f",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=0ff93bb227664f9f8b433843e7bc526c status=SUPPRESSED channel=simulation",
+      "operation_id": "09c0ce66df37d6db71f1afc87612981f",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.286725Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "13256877849d4d8e87e2dda4bf5478bb",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "ded8fa2c-2b1b-4c5e-be07-d3e4cb3c2b31",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=13256877849d4d8e87e2dda4bf5478bb status=SUPPRESSED channel=simulation",
+      "operation_id": "e5e46cea188e618847b68fde028c47ca",
+      "status": "SUPPRESSED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.281857Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "0bd2c3ccd8a24a14a69e9024d286b1cc",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a9ae0000-4cd5-4463-aace-184e42396cfb",
+      "kind": "trace",
+      "message": "Notification event processed: event_id=0bd2c3ccd8a24a14a69e9024d286b1cc status=SIMULATED channel=simulation",
+      "operation_id": "367ddcdb4a517395af9202afff827e54",
+      "status": "SIMULATED",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:15.278538Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "ded8fa2c-2b1b-4c5e-be07-d3e4cb3c2b31",
+      "kind": "request",
+      "operation_id": "e5e46cea188e618847b68fde028c47ca",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:14.631625Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a8b2ff10-468b-40e1-b5fa-180511463e5f",
+      "kind": "request",
+      "operation_id": "09c0ce66df37d6db71f1afc87612981f",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:14.631391Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a9ae0000-4cd5-4463-aace-184e42396cfb",
+      "kind": "request",
+      "operation_id": "367ddcdb4a517395af9202afff827e54",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:14.628766Z"
+    },
+    {
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "ad3a74e1-ac73-41b7-9970-7aba0aeeaf54",
+      "kind": "request",
+      "operation_id": "8a8abfbffbfd02b5a87fddf79538a2ea",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:14.619653Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 36,
+        "retry": 0,
+        "skipped": 0
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "c94ec8d5-c5a0-4f48-a43c-c4a668c576a9",
+      "kind": "trace",
+      "message": "Outbox dispatch outcomes: {'queued': 36, 'retry': 0, 'failed': 0, 'skipped': 0}",
+      "operation_id": "e938bce96ea4eecf2d6a81dbe24b5c2f",
+      "success": null,
+      "time_utc": "2026-11-30T11:27:09.408186Z"
+    },
+    {
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "c94ec8d5-c5a0-4f48-a43c-c4a668c576a9",
+      "kind": "request",
+      "operation_id": "e938bce96ea4eecf2d6a81dbe24b5c2f",
+      "success": true,
+      "time_utc": "2026-11-30T11:27:00.003844Z"
+    }
+  ],
+  "observed_at_utc": "2026-11-30T11:44:46.825248Z",
+  "operation_correlations": [
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "19e2b7e6-e93d-4902-a59f-409960d72f7a",
+      "invocation_ids_match": true,
+      "operation_id": "648bbe828c30966870adbaa5ec42bcb1",
+      "request_invocation_id": "19e2b7e6-e93d-4902-a59f-409960d72f7a",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:44:01.182150Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "fc9ef6a6-2a2f-4cf1-a375-7b330cfb68bf",
+      "invocation_ids_match": true,
+      "operation_id": "c38416eb0d83a1bbc0640c555e9a5879",
+      "request_invocation_id": "fc9ef6a6-2a2f-4cf1-a375-7b330cfb68bf",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:43:01.181360Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "750e8c37-9401-40d4-a122-915b40aacac8",
+      "invocation_ids_match": true,
+      "operation_id": "0cef598b71810009d9f18e002b2f9093",
+      "request_invocation_id": "750e8c37-9401-40d4-a122-915b40aacac8",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:42:01.205554Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "7ae3c755-b51a-454f-a37e-933ed5087bbb",
+      "invocation_ids_match": true,
+      "operation_id": "a41a39afa224e3d210ba2930088df024",
+      "request_invocation_id": "7ae3c755-b51a-454f-a37e-933ed5087bbb",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:41:01.187953Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "ad905f2c-7256-45ff-bef5-d5cefb0f9b50",
+      "invocation_ids_match": true,
+      "operation_id": "2a28bfdd610a1111a110a7808d929025",
+      "request_invocation_id": "ad905f2c-7256-45ff-bef5-d5cefb0f9b50",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:40:01.194863Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "49b04c06-fe46-49f6-b354-2bf1d717bcc9",
+      "invocation_ids_match": true,
+      "operation_id": "1e8d56b42ba36e500e8179860460212b",
+      "request_invocation_id": "49b04c06-fe46-49f6-b354-2bf1d717bcc9",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:39:01.176036Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "daa62af6-a51c-491d-882d-ad5d2b7c4b19",
+      "invocation_ids_match": true,
+      "operation_id": "ace480d73c1e0ad85a82c42c423118a7",
+      "request_invocation_id": "daa62af6-a51c-491d-882d-ad5d2b7c4b19",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:38:01.001557Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "c84ddd58-c3d7-4883-abac-23b0acd478d4",
+      "invocation_ids_match": true,
+      "operation_id": "469884fd9e80f0f7f63682f4b1c49f08",
+      "request_invocation_id": "c84ddd58-c3d7-4883-abac-23b0acd478d4",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:37:01.277617Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "d6497929-548a-4fe3-a80a-bbe8c109056c",
+      "invocation_ids_match": true,
+      "operation_id": "1d432fd3c94bdd3367c856a3cd226b74",
+      "request_invocation_id": "d6497929-548a-4fe3-a80a-bbe8c109056c",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:36:01.099500Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "cedb8e67-f248-4d90-a7ea-a68b848fe271",
+      "invocation_ids_match": true,
+      "operation_id": "5e4d8d6768d23ce826b2c38ecc4f22cd",
+      "request_invocation_id": "cedb8e67-f248-4d90-a7ea-a68b848fe271",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:35:01.096939Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "4045b57f-6a14-4cbb-ab78-7fa6c573acf9",
+      "invocation_ids_match": true,
+      "operation_id": "9cf5c0f3a2773f62cd9a0903dcbee357",
+      "request_invocation_id": "4045b57f-6a14-4cbb-ab78-7fa6c573acf9",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:34:01.074061Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 58
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "c8c78b32-563e-45c1-9a6a-0773116c4fcf",
+      "invocation_ids_match": true,
+      "operation_id": "24aa76e5bef7e5dd5ffe62b1a0762a4f",
+      "request_invocation_id": "c8c78b32-563e-45c1-9a6a-0773116c4fcf",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:33:01.174681Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "bd0831076055492d97c184113fffd87a",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "ab6b424b-61c2-4a6a-b5d5-a39ff38498cb",
+      "invocation_ids_match": true,
+      "operation_id": "7e29d144c241f9c9e58d54fe2e62b857",
+      "request_invocation_id": "ab6b424b-61c2-4a6a-b5d5-a39ff38498cb",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:32:05.201158Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "5fc9c5fbc7a04c0d9ff519adf8bcade5",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "36187c11-1b04-4403-a54e-27ca23ea117d",
+      "invocation_ids_match": true,
+      "operation_id": "bd4366dbd20c68b92a95fc97b23e6ff5",
+      "request_invocation_id": "36187c11-1b04-4403-a54e-27ca23ea117d",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:32:05.197750Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 2,
+        "retry": 0,
+        "skipped": 56
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "58bc4eac-e37f-4b8e-8ef3-047f92c43083",
+      "invocation_ids_match": true,
+      "operation_id": "ead01a0ac27dac4af65e441cb20d93cd",
+      "request_invocation_id": "58bc4eac-e37f-4b8e-8ef3-047f92c43083",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:32:01.374031Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "0249ef41a70b42189162c3f12474aaa5",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "77dd73e4-833d-4f9f-a3be-40de32ac3511",
+      "invocation_ids_match": true,
+      "operation_id": "571929447dffcf9c8eb74160db83a2e0",
+      "request_invocation_id": "77dd73e4-833d-4f9f-a3be-40de32ac3511",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:31:05.331582Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "8f15632bbe3a4dfdaf3b0a7a6210a227",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "f428dc64-e947-49eb-aa74-a79f69c26b66",
+      "invocation_ids_match": true,
+      "operation_id": "68d68df27227c9de4cdc64af208f69b9",
+      "request_invocation_id": "f428dc64-e947-49eb-aa74-a79f69c26b66",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:31:05.317044Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "a220148bfd154e18957d7fe9130bf140",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "464aeca8-cc94-4923-a792-e93d60caa5dc",
+      "invocation_ids_match": true,
+      "operation_id": "db7ea3a191cc1d095f5b4b7edda6f9c2",
+      "request_invocation_id": "464aeca8-cc94-4923-a792-e93d60caa5dc",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:31:05.312549Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "68b4f2168cb4404989dd975c6f1d6317",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "9b1bedd6-fd54-46a0-8927-e625e4d01fa7",
+      "invocation_ids_match": true,
+      "operation_id": "4dd37e984c7a68bc31833e5c565ead79",
+      "request_invocation_id": "9b1bedd6-fd54-46a0-8927-e625e4d01fa7",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:31:05.274275Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 4,
+        "retry": 0,
+        "skipped": 52
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "9f81160f-5f21-4b97-a77e-27089571b873",
+      "invocation_ids_match": true,
+      "operation_id": "381fc07bc931a620561b42dd8e5f04ab",
+      "request_invocation_id": "9f81160f-5f21-4b97-a77e-27089571b873",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:31:01.693711Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "f0adfcd5143046f7a155dfe0e7badcc5",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "85e195f6-d38d-43a0-9eb4-788724220fb9",
+      "invocation_ids_match": true,
+      "operation_id": "b03fc7ea72ed814b1dd681dcf5e74a92",
+      "request_invocation_id": "85e195f6-d38d-43a0-9eb4-788724220fb9",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:30:06.047547Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 1,
+        "retry": 0,
+        "skipped": 51
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "5c434702-b611-470e-866b-c48a818852e6",
+      "invocation_ids_match": true,
+      "operation_id": "1f5c0256ed9020e677119ba19466c6a0",
+      "request_invocation_id": "5c434702-b611-470e-866b-c48a818852e6",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:30:01.680914Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "eaad62aee7e24da197d9254759272dc3",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "72f3f4c0-7a50-4c2a-8e57-0a870da1d9a9",
+      "invocation_ids_match": true,
+      "operation_id": "f906d43199c22f5ae6237d705883029d",
+      "request_invocation_id": "72f3f4c0-7a50-4c2a-8e57-0a870da1d9a9",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:08.825248Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "f797a5026b0d41e1a1ee5558cb8338ac",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "479a7d55-693a-4e11-b74a-4fe67ea2dbbe",
+      "invocation_ids_match": true,
+      "operation_id": "78e3fb02010e2940e7e1765c9c116be1",
+      "request_invocation_id": "479a7d55-693a-4e11-b74a-4fe67ea2dbbe",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:08.824265Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "e20c8fa4b6d04ad29baccf6a00958a5d",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "e2869460-aff5-4330-bc4a-c38aaa0e5441",
+      "invocation_ids_match": true,
+      "operation_id": "cd16648e5786d925f7c2f9ea466d5b09",
+      "request_invocation_id": "e2869460-aff5-4330-bc4a-c38aaa0e5441",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:08.821620Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "bfe3b1a84565454eac6eedb1dc1a07dc",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "f2600f80-ea17-46a4-8d6c-d6271aa2a55b",
+      "invocation_ids_match": true,
+      "operation_id": "5c9b5f3e4a930c307ef85e196bbb7fa2",
+      "request_invocation_id": "f2600f80-ea17-46a4-8d6c-d6271aa2a55b",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:08.698870Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "c0b57d19810c4f4fba8527d8f9d26d43",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "8676d542-c8cd-42ed-9100-307a46b28f0d",
+      "invocation_ids_match": true,
+      "operation_id": "c9f654707a408806d31bd1c130bdac8d",
+      "request_invocation_id": "8676d542-c8cd-42ed-9100-307a46b28f0d",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:08.696366Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "c9f44ff857034a879102486ef1e24db2",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "451f25e1-1350-4b07-a7a2-f36b887c8513",
+      "invocation_ids_match": true,
+      "operation_id": "42094e051ba98c0f0a4bdc7de95e6937",
+      "request_invocation_id": "451f25e1-1350-4b07-a7a2-f36b887c8513",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:08.696366Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "c9d86a5c6126401b9f956e68336e5209",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a9d7d7b1-7d4a-41ff-b914-13519f75dc36",
+      "invocation_ids_match": true,
+      "operation_id": "54eb9f582f9a37dee90b163a8f2f21e2",
+      "request_invocation_id": "a9d7d7b1-7d4a-41ff-b914-13519f75dc36",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:08.693713Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "5da66c773cdd4877bf2307a4c2a03334",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "4f59c927-560e-45b1-9a08-f88ea2651342",
+      "invocation_ids_match": true,
+      "operation_id": "6f4c827a0a6695aac4c617d975381b9c",
+      "request_invocation_id": "4f59c927-560e-45b1-9a08-f88ea2651342",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:08.576437Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "bd2ae6667522469887ffa53cdcf94dd0",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "e0d437c5-13c2-47ff-a360-780cb6d6fe93",
+      "invocation_ids_match": true,
+      "operation_id": "71c46444ca1cf3ab289377c533e155b6",
+      "request_invocation_id": "e0d437c5-13c2-47ff-a360-780cb6d6fe93",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:08.561421Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "b708c914ca0a45b68b934b3c86dc9dc0",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "848499f4-9317-40cb-964e-ab47672a488c",
+      "invocation_ids_match": true,
+      "operation_id": "77668a713d4cf0026afc59a3bc4fdbce",
+      "request_invocation_id": "848499f4-9317-40cb-964e-ab47672a488c",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:08.558101Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "6c5ce68a88884f12837d871e97caee2b",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "313263f5-76b2-4c8b-88dd-6a9b9c63b28a",
+      "invocation_ids_match": true,
+      "operation_id": "d3ec10d71484c92891ec621d65660214",
+      "request_invocation_id": "313263f5-76b2-4c8b-88dd-6a9b9c63b28a",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:08.548669Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "576498f1128240b882ce6a2f7606a22d",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "03f99d3d-de57-4b24-b33f-67f14f66d5c0",
+      "invocation_ids_match": true,
+      "operation_id": "0c49d8bcc79add3645f41f5a766d32b2",
+      "request_invocation_id": "03f99d3d-de57-4b24-b33f-67f14f66d5c0",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:08.369577Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "26396fe7780d4c50a0f7a2daac3ba512",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "ab0fc3b3-e6c4-44d9-82d0-18a143620ace",
+      "invocation_ids_match": true,
+      "operation_id": "67fb91ef38e9b5421d5061e69aebdbe3",
+      "request_invocation_id": "ab0fc3b3-e6c4-44d9-82d0-18a143620ace",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:08.365071Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "4b1d6a70ca574f3e8d1d185e522cc9c7",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "c6bc130c-540f-46fa-aace-fa7e15d1e908",
+      "invocation_ids_match": true,
+      "operation_id": "12e66e2066c43b363d26f32d71f23e52",
+      "request_invocation_id": "c6bc130c-540f-46fa-aace-fa7e15d1e908",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:08.340414Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "277165ff5e3943e88a8b3e4b259eca26",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "419f81ed-dc46-4903-954e-56aefdb47854",
+      "invocation_ids_match": true,
+      "operation_id": "a5a66f5e71ee7ad468eb9da8746f890b",
+      "request_invocation_id": "419f81ed-dc46-4903-954e-56aefdb47854",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:08.303806Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 15,
+        "retry": 0,
+        "skipped": 36
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "25fb8a3a-d2f5-436b-9a9b-4d9a5602d986",
+      "invocation_ids_match": true,
+      "operation_id": "e4b5c1c7cd66e3b5257cb78952d67984",
+      "request_invocation_id": "25fb8a3a-d2f5-436b-9a9b-4d9a5602d986",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:29:02.793460Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 0,
+        "retry": 0,
+        "skipped": 36
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "470d76ff-0ded-46af-bff8-3aca19393d2e",
+      "invocation_ids_match": true,
+      "operation_id": "ef3d7259c569fcbeb1c62923000cbfd8",
+      "request_invocation_id": "470d76ff-0ded-46af-bff8-3aca19393d2e",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:28:00.698065Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "e6c33e8a01e94ed781c9fa9c9c9b1d94",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "34722502-2b69-4920-8b5a-642245e0176f",
+      "invocation_ids_match": true,
+      "operation_id": "ffef5a21d929bdab9eb145b2b97d95cd",
+      "request_invocation_id": "34722502-2b69-4920-8b5a-642245e0176f",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.943238Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "fd35c999e5e14d688a1d847eb382c9e4",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "d3f09e3a-2e9b-4c50-bf17-17917100feba",
+      "invocation_ids_match": true,
+      "operation_id": "7c823656c64b2602ed67749ad93e6aca",
+      "request_invocation_id": "d3f09e3a-2e9b-4c50-bf17-17917100feba",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.942834Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "ed1f0b2204c3483989fbf780e697efd0",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a3c55dac-1880-46aa-ba95-4cd97f944f01",
+      "invocation_ids_match": true,
+      "operation_id": "703ba925f248468f98a559d115b9bcd8",
+      "request_invocation_id": "a3c55dac-1880-46aa-ba95-4cd97f944f01",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.942343Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "fa3574a8524446c9bcf90242953ecd0d",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "cf26c846-0cb1-4739-bb6a-594bfefa9f87",
+      "invocation_ids_match": true,
+      "operation_id": "56b48b6169086c172a32340cbd6e550b",
+      "request_invocation_id": "cf26c846-0cb1-4739-bb6a-594bfefa9f87",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.941144Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "e2f8bb50fcf9489b94e9b09c8bc41800",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "5151463d-3eb7-41aa-b929-9d7ab655b891",
+      "invocation_ids_match": true,
+      "operation_id": "e3868e4b73a2a91fdcf2899fb50d72ef",
+      "request_invocation_id": "5151463d-3eb7-41aa-b929-9d7ab655b891",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.872918Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "d94dc484e16241f0b81210a81989c3b9",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "1eb3347b-7595-4729-82c0-13462dc534c6",
+      "invocation_ids_match": true,
+      "operation_id": "4d9364c83dd1a5a35ced3f8049a5dcab",
+      "request_invocation_id": "1eb3347b-7595-4729-82c0-13462dc534c6",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.872891Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "e2da31c8f7f94310b262e7845c353d55",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "8f32cac9-1924-4046-baa6-7d8d661ad5b5",
+      "invocation_ids_match": true,
+      "operation_id": "2a3b8b9a4edc18e873220039aa39d3ec",
+      "request_invocation_id": "8f32cac9-1924-4046-baa6-7d8d661ad5b5",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.846376Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "d46fa8c1d82c4bbf80237723cf56c526",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "1a1dac83-a9c9-481f-88c8-2663c151c7a3",
+      "invocation_ids_match": true,
+      "operation_id": "d9b32678e59b1c5d37dd48a849e68655",
+      "request_invocation_id": "1a1dac83-a9c9-481f-88c8-2663c151c7a3",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.846093Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "d3008739ea334765a7a3fbde5e75e0e8",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "348c6610-fdbe-438f-a46e-354d5548dd8a",
+      "invocation_ids_match": true,
+      "operation_id": "350bfa58f14f15f3992fb5ea3fa4abc6",
+      "request_invocation_id": "348c6610-fdbe-438f-a46e-354d5548dd8a",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.777806Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "cb7761421d1a4fd79c8a8d5664e9c560",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "275c8b6e-e7b4-441e-9538-b1ca65a50443",
+      "invocation_ids_match": true,
+      "operation_id": "7bbdc52f7a662027292c59da3a40b2b6",
+      "request_invocation_id": "275c8b6e-e7b4-441e-9538-b1ca65a50443",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.777443Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "ca3630bd3891403e9b8848f98999af23",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "f5ca0dec-1f6c-4064-85e0-46b49b98f994",
+      "invocation_ids_match": true,
+      "operation_id": "69e087b40e60bfa1686c199b09f97b50",
+      "request_invocation_id": "f5ca0dec-1f6c-4064-85e0-46b49b98f994",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.769472Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "c6431053c0de4636ad612b6275c79e19",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "8f4d6cc7-dd83-4b4a-b827-b060e5f88140",
+      "invocation_ids_match": true,
+      "operation_id": "502f9e81584d1082bed6984c94ff6ac5",
+      "request_invocation_id": "8f4d6cc7-dd83-4b4a-b827-b060e5f88140",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.768660Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "c575ee07d2d847c59fe26d039bb5c74b",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "6de5e00a-2bc5-4ded-b82f-d7188493dad3",
+      "invocation_ids_match": true,
+      "operation_id": "638146235925241fdae84aa61a696835",
+      "request_invocation_id": "6de5e00a-2bc5-4ded-b82f-d7188493dad3",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.711603Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "b06ae1ef2aa2470d9027c58b097979a4",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "3b45ee49-22b4-40ce-ad01-dd5aaafbde04",
+      "invocation_ids_match": true,
+      "operation_id": "8493b504310596be8202f2df89e00b60",
+      "request_invocation_id": "3b45ee49-22b4-40ce-ad01-dd5aaafbde04",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.706279Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "b8c24602e95f403f8755996f26d47946",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "951e2bfb-df73-40aa-b4e0-d3a596262d9f",
+      "invocation_ids_match": true,
+      "operation_id": "24e1651087c4b3eaec6518090a711fe1",
+      "request_invocation_id": "951e2bfb-df73-40aa-b4e0-d3a596262d9f",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.705471Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "b90d4c505a794bd78633d234aeff4684",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "67e63bfe-52ee-4b14-bdf1-9070efbd030d",
+      "invocation_ids_match": true,
+      "operation_id": "4e3b5d77553698db7bae437a97999436",
+      "request_invocation_id": "67e63bfe-52ee-4b14-bdf1-9070efbd030d",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.705145Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "a392e31ef5fa43b68747e25dced99c5a",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "7973d6e6-2eeb-4650-8bd5-679f863ea19e",
+      "invocation_ids_match": true,
+      "operation_id": "0eaf49763688e6a1dc37e6bd464933ad",
+      "request_invocation_id": "7973d6e6-2eeb-4650-8bd5-679f863ea19e",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.634178Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "9b4a1febfbbc40a4af115190bbbd91fc",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a58eeeb4-3097-4f61-8dee-d0e4b0edd8c4",
+      "invocation_ids_match": true,
+      "operation_id": "2c6d4ac26e9e260061ea61aacdfe5061",
+      "request_invocation_id": "a58eeeb4-3097-4f61-8dee-d0e4b0edd8c4",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.633610Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "943f6c1d43f644d59ba11c6a8a98e7bc",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "6be2945c-a49f-4dbd-be4c-5bb2d7ca1025",
+      "invocation_ids_match": true,
+      "operation_id": "5afbdbbff090c2d4c9641ebd4e86ccb7",
+      "request_invocation_id": "6be2945c-a49f-4dbd-be4c-5bb2d7ca1025",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.631908Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "9596e9612fc345be9739c1f95a695ed0",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a2e0eff8-b66b-48fd-8297-a01935e5cc0a",
+      "invocation_ids_match": true,
+      "operation_id": "f0c4f6251fc3651a825b71acd4d1b08f",
+      "request_invocation_id": "a2e0eff8-b66b-48fd-8297-a01935e5cc0a",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.631042Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "8ae7f74783d24d71a37a5d45d018c33f",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "311852d5-5288-453b-9f16-abf7ccfce82b",
+      "invocation_ids_match": true,
+      "operation_id": "64dd8f2c862d8908d6ce1e4b021feccc",
+      "request_invocation_id": "311852d5-5288-453b-9f16-abf7ccfce82b",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.598508Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "7ecaba4069d94ac89014102ae63acd04",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "30ba3a9b-5363-40b0-a600-9784d513a5a6",
+      "invocation_ids_match": true,
+      "operation_id": "934673febb18e2a911482fd23714eb33",
+      "request_invocation_id": "30ba3a9b-5363-40b0-a600-9784d513a5a6",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.558269Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "853c2316a042422ca560e6142df7ff90",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "ebbc0699-b6fb-4972-9ab5-16699592a362",
+      "invocation_ids_match": true,
+      "operation_id": "5159a033cbd62e8494688d88aad02a3a",
+      "request_invocation_id": "ebbc0699-b6fb-4972-9ab5-16699592a362",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.557893Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "816fe2b291df43459e20f39c2d5b0a56",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a9d11c18-4c6b-4e14-a806-a1d793045b97",
+      "invocation_ids_match": true,
+      "operation_id": "fa87809c6763b8de3cf7d1a22c54f504",
+      "request_invocation_id": "a9d11c18-4c6b-4e14-a806-a1d793045b97",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.556622Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "7ad8934fc3344892862595d806b002a0",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "49178077-8e01-4d7a-aff3-e9cfe8ca5ca5",
+      "invocation_ids_match": true,
+      "operation_id": "7b0a7e5b61c70690a04142ee42b5d16a",
+      "request_invocation_id": "49178077-8e01-4d7a-aff3-e9cfe8ca5ca5",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.484622Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "7cc00ae1705e498d9292f296ead5f9ca",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "e36fd125-3bae-4910-8aa9-a636e2c24ae8",
+      "invocation_ids_match": true,
+      "operation_id": "91a0ae5a85676f5995b75c7c008d4ccc",
+      "request_invocation_id": "e36fd125-3bae-4910-8aa9-a636e2c24ae8",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.483967Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "5c802cca9a19477890ebb4e6e1fba328",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "47e75f1c-28cb-4955-b486-2d5f5f7a7777",
+      "invocation_ids_match": true,
+      "operation_id": "bcc4890dcd7552828d107e9575615053",
+      "request_invocation_id": "47e75f1c-28cb-4955-b486-2d5f5f7a7777",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.481873Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "37cf67754bb8497cab64ef8d1458f188",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "2026f643-af73-4097-be8b-9bbe1a6c65b8",
+      "invocation_ids_match": true,
+      "operation_id": "b792ee4f03f2dca156721e17d701661d",
+      "request_invocation_id": "2026f643-af73-4097-be8b-9bbe1a6c65b8",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.474051Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "1c86da3705864c47af5785958cc0c2fe",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "6f7dd063-502c-4b22-9a6d-34f492e72616",
+      "invocation_ids_match": true,
+      "operation_id": "fc6197da7e34d90d8ca2d322013442ae",
+      "request_invocation_id": "6f7dd063-502c-4b22-9a6d-34f492e72616",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.426667Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "36dc11bde2244acbbfc3d8db9d0366c1",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "e48b3af7-9816-4896-810c-5675299a253c",
+      "invocation_ids_match": true,
+      "operation_id": "07a8e051d1d8c878c998531cc7e1881f",
+      "request_invocation_id": "e48b3af7-9816-4896-810c-5675299a253c",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.413622Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "18501cdfdf91493eb0287cb645d5b5ec",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "da032cde-7b29-428b-8e32-2852f6c92f24",
+      "invocation_ids_match": true,
+      "operation_id": "66e9975d5e40522278c31c2ceeb696b0",
+      "request_invocation_id": "da032cde-7b29-428b-8e32-2852f6c92f24",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.405726Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "2e8eb3987d9c4902bf470bb47c8c31bc",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "08c002a0-9de8-4938-bd38-efb77e53a8dd",
+      "invocation_ids_match": true,
+      "operation_id": "e9fbe7bce25b79e1e716c1725e8bb2dd",
+      "request_invocation_id": "08c002a0-9de8-4938-bd38-efb77e53a8dd",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.403209Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "041f127eaed841a88a03a235a468dfca",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "ad3a74e1-ac73-41b7-9970-7aba0aeeaf54",
+      "invocation_ids_match": true,
+      "operation_id": "8a8abfbffbfd02b5a87fddf79538a2ea",
+      "request_invocation_id": "ad3a74e1-ac73-41b7-9970-7aba0aeeaf54",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.301644Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "0ff93bb227664f9f8b433843e7bc526c",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a8b2ff10-468b-40e1-b5fa-180511463e5f",
+      "invocation_ids_match": true,
+      "operation_id": "09c0ce66df37d6db71f1afc87612981f",
+      "request_invocation_id": "a8b2ff10-468b-40e1-b5fa-180511463e5f",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.286725Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "13256877849d4d8e87e2dda4bf5478bb",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "ded8fa2c-2b1b-4c5e-be07-d3e4cb3c2b31",
+      "invocation_ids_match": true,
+      "operation_id": "e5e46cea188e618847b68fde028c47ca",
+      "request_invocation_id": "ded8fa2c-2b1b-4c5e-be07-d3e4cb3c2b31",
+      "status": "SUPPRESSED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.281857Z"
+    },
+    {
+      "channel": "simulation",
+      "event_id": "0bd2c3ccd8a24a14a69e9024d286b1cc",
+      "function_name": "ProcessBookingNotification",
+      "invocation_id": "a9ae0000-4cd5-4463-aace-184e42396cfb",
+      "invocation_ids_match": true,
+      "operation_id": "367ddcdb4a517395af9202afff827e54",
+      "request_invocation_id": "a9ae0000-4cd5-4463-aace-184e42396cfb",
+      "status": "SIMULATED",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:15.278538Z"
+    },
+    {
+      "dispatch": {
+        "failed": 0,
+        "queued": 36,
+        "retry": 0,
+        "skipped": 0
+      },
+      "function_name": "DispatchBookingOutbox",
+      "invocation_id": "c94ec8d5-c5a0-4f48-a43c-c4a668c576a9",
+      "invocation_ids_match": true,
+      "operation_id": "e938bce96ea4eecf2d6a81dbe24b5c2f",
+      "request_invocation_id": "c94ec8d5-c5a0-4f48-a43c-c4a668c576a9",
+      "successful_request_same_operation_id": true,
+      "time_utc": "2026-11-30T11:27:09.408186Z"
+    }
+  ],
+  "query_end_utc": "2026-11-30T11:44:43.000544Z",
+  "query_start_utc": "2026-11-30T11:09:39.131862Z",
+  "queue_success_with_exact_event_trace_observed": true,
+  "status": "OBSERVED_CORRELATED",
+  "timer_success_with_queued_event_count_observed": true,
+  "truncated": false
+}
