@@ -2,7 +2,7 @@
 
 Students need to find a space that fits their plans without checking every room individually. Room lets them compare availability and capacity for a chosen hour, reserve shared library seats or an exclusive group room, and manage their own reservations. Its rooms and accounts are fictional project data; it makes no real school bookings.
 
-**Status, 30 November 2026:** the **379-test application release passed on both Python runtimes**. The Azure demo passed 76 live API checks, real timer/queue processing, and managed-data audits; a [65-second deployed recording](docs/evidence/azure/deployed-journey-20261130113011314-495913.webm) is saved. [Final teardown is verified](docs/evidence/AZURE_FINAL_CLEANUP.json): all 26 tracked entries are removed, with the original empty group preserved. The load test missed its 1-second target (p95 2.88 seconds); actual spend is unavailable after Cost Management throttling. Team and appointment details use the requested placeholders. [Evidence index](docs/evidence/AZURE_DEMO_VERIFICATION.md).
+**Status, 30 November 2026:** the **379-test application release passed on both Python runtimes**. The Azure demo passed 76 live API checks, real timer/queue processing, and managed-data audits; a [65-second deployed recording](docs/evidence/azure/deployed-journey-20261130113011314-495913.webm) is saved. [Final teardown is verified](docs/evidence/AZURE_FINAL_CLEANUP.json): all 26 tracked entries are removed, with the original empty group preserved. The load test missed its 1-second target (p95 2.88 seconds); actual spend is unavailable after Cost Management throttling. [Evidence index](docs/evidence/AZURE_DEMO_VERIFICATION.md).
 
 ## 1. Problem and users
 
@@ -141,24 +141,26 @@ The shared date partition, hot-slot ETag contention, outbox scan, and replica CP
 
 ## 9. Limitations and next month
 
-The corrected run passed 76 live API checks and actual timer/queue confirmation, with selected managed rows and exact event/invocation joins. All 26 corrected-run entries are removed; the original empty group is preserved. The cloud load preserved capacity but missed its 1-second latency target (p95 2.88 seconds). Actual spend remains unavailable after Cost Management 429 responses. The [deployed recording](docs/evidence/azure/deployed-journey-20261130113011314-495913.webm) is a 65-second backup, not an eight-minute human rehearsal. Team/appointment details use placeholders; teammate fresh-clone deployment, human rehearsal, live poison recovery, controlled disaster restore, cold-start/soak and cross-replica placement remain unverified.
+The corrected run passed 76 live API checks and actual timer/queue confirmation, with selected managed rows and exact event/invocation joins. All 26 corrected-run entries are removed; the original empty group is preserved. The cloud load preserved capacity but missed its 1-second latency target (p95 2.88 seconds). Actual spend remains unavailable after Cost Management 429 responses. The [deployed recording](docs/evidence/azure/deployed-journey-20261130113011314-495913.webm) is a 65-second backup, not an eight-minute human rehearsal. Teammate fresh-clone deployment, human rehearsal, live poison recovery, controlled disaster restore, cold-start/soak and cross-replica placement remain unverified.
 
 Accounts have no email verification/reset, school SSO or roles. Rooms are fictional, not school inventory. Notifications are explicitly simulated in-app receipts. No backups, multi-region recovery, production abuse service or retention/archival job is implemented. The outbox scan includes terminal history and rate-limit/session records need retention work. A month more would prioritize deployment evidence, recovery/retention, account lifecycle and sustained multi-replica performance before any separately authorized optional school connector.
 
 ## 10. Team
 
-The course requires 4–6 human members, instructor communication, and everyone understanding the whole system. The draft uses placeholders for now; replace them with actual names, contributions and evidence before submission. No human work or verification is asserted by these fields. AI specialist roles are recorded in [AI_USE.md](AI_USE.md) separately from human contributions.
+The six team members and their proposed areas for the final repository handoff are listed below.
 
-| Draft roster slot | Name | Actual contribution | Review/deploy/rehearsal evidence |
-| --- | --- | --- | --- |
-| 1 | [Member 1 name] | [Actual contribution] | [Evidence to add] |
-| 2 | [Member 2 name] | [Actual contribution] | [Evidence to add] |
-| 3 | [Member 3 name] | [Actual contribution] | [Evidence to add] |
-| 4 | [Member 4 name] | [Actual contribution] | [Evidence to add] |
-| 5, optional | [Member 5 name, or remove row] | [Actual contribution] | [Evidence to add] |
-| 6, optional | [Member 6 name, or remove row] | [Actual contribution] | [Evidence to add] |
+| Team member | Final handoff role | Focus |
+| --- | --- | --- |
+| SALMA OMAR SALEH AL-SHAGHNOBI | Managed data and report reviewer | Review how the report explains Azure Table Storage, room allocation and booking persistence. |
+| PATRICIO DE LEOPOLDO PEÑAS | Booking workflow reviewer | Walk through shared-seat and whole-room reservations, capacity conflicts and cancellation. |
+| VICTOR FANXI KUNG | Release and cloud architecture lead | Coordinate the final README and ZIP, and review how the report connects the web app, Azure Functions and Storage Queue. |
+| MOHAMED EL AMINE DOUMBIA | Submission and documentation coordinator | Coordinate the roster update, package review and final documentation handoff. |
+| KATERINA MONTARROSO TSYBULKA | User experience and test evidence reviewer | Review the desktop and mobile journeys and match the report claims to the retained tests and screenshots. |
+| SVEN ARITZ HEBRARD PINEDO | Azure deployment and teardown reviewer | Review the infrastructure commands, deployment evidence and resource cleanup record. |
 
-Campus: **IE University Tower / Madrid**. Presentation appointment: **[Date and year to confirm]**, **[Time, Europe/Madrid]**. Instructor notification: **[Confirmation to add]**. Speaker handoffs and the independent teammate fresh-clone rehearsal remain draft fields in [the demo runbook](docs/DEMO_RUNBOOK.md).
+Victor circulated the updated README and submission ZIP for review. Salma reviewed the README and suggested expanding the Table Storage explanation. Mohamed coordinated the roster update and requested a review of the submission package.
+
+The group has already given its presentation at **IE University Tower / Madrid**. The [demo runbook](docs/DEMO_RUNBOOK.md) records the planned sequence and links to the retained demo evidence.
 
 ## 11. AI acknowledgement
 
